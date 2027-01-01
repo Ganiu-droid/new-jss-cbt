@@ -1,0 +1,40 @@
+{
+  "portal": "THE SCIENCE SQUARE TUTORIALS",
+  "motto": "Fostering learning, fueling ambitions.",
+  "phone": "08137450840",
+  "exam": "BECE",
+  "version": "1.0.0",
+  "files": [
+    "english.json",
+    "english-module-4.json",
+    "mathematics.json",
+    "basic-science.json",
+    "basic-technology.json"
+  ],
+  "subjects": [
+    {
+      "id": "english",
+      "name": "English Language",
+      "file": "english.json",
+      "classes": ["JSS 1", "JSS 2", "JSS 3", "BECE"]
+    },
+    {
+      "id": "mathematics",
+      "name": "Mathematics",
+      "file": "mathematics.json",
+      "classes": ["JSS 1", "JSS 2", "JSS 3", "BECE"]
+    },
+    {
+      "id": "basic-science",
+      "name": "Basic Science",
+      "file": "basic-science.json",
+      "classes": ["JSS 1", "JSS 2", "JSS 3", "BECE"]
+    },
+    {
+      "id": "basic-technology",
+      "name": "Basic Technology",
+      "file": "basic-technology.json",
+      "classes": ["JSS 2", "JSS 3", "BECE"]
+    }
+  ]
+}

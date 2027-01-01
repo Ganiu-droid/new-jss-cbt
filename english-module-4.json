@@ -1,0 +1,1710 @@
+{
+  "subject": "English Language",
+  "exam": "BECE",
+  "module": "Module 4: Direct/Indirect Speech, Question Tags & Vocabulary",
+  "passages": {},
+  "subjects": {
+    "English Language": [
+      {
+        "id": "eng-mod4-001",
+        "topic": "Direct and Indirect (Reported) Speech",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to indirect speech: She said, “I am very tired today.”",
+        "options": [
+          "She said that she is very tired today.",
+          "She said that she was very tired that day.",
+          "She said that I was very tired that day.",
+          "She said that she had been very tired today."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: She said that she was very tired that day."
+      },
+      {
+        "id": "eng-mod4-002",
+        "topic": "Direct and Indirect (Reported) Speech",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to indirect speech: “We will travel to Abuja tomorrow,” the boys said.",
+        "options": [
+          "The boys said that they will travel to Abuja tomorrow.",
+          "The boys said that they would travel to Abuja the next day.",
+          "The boys said that we would travel to Abuja the next day.",
+          "The boys said that they would travel to Abuja yesterday."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: The boys said that they would travel to Abuja the next day."
+      },
+      {
+        "id": "eng-mod4-003",
+        "topic": "Direct and Indirect (Reported) Speech",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to indirect speech: The teacher asked, “Have you completed your assignment?”",
+        "options": [
+          "The teacher asked if I have completed my assignment.",
+          "The teacher asked if I had completed my assignment.",
+          "The teacher asked had I completed my assignment.",
+          "The teacher asked if you had completed your assignment."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: The teacher asked if I had completed my assignment."
+      },
+      {
+        "id": "eng-mod4-004",
+        "topic": "Direct and Indirect (Reported) Speech",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to indirect speech: “Do not make noise in the library,” the librarian warned us.",
+        "options": [
+          "The librarian warned us not to make noise in the library.",
+          "The librarian warned us to not make noise in the library.",
+          "The librarian warned us that do not make noise in the library.",
+          "The librarian warned us didn't make noise in the library."
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: The librarian warned us not to make noise in the library."
+      },
+      {
+        "id": "eng-mod4-005",
+        "topic": "Direct and Indirect (Reported) Speech",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "In reported speech, the word “yesterday” changes to ________.",
+        "options": [
+          "the next day",
+          "the previous day (or the day before)",
+          "that day",
+          "two days ago"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: the previous day (or the day before)"
+      },
+      {
+        "id": "eng-mod4-006",
+        "topic": "Direct and Indirect (Reported) Speech",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to indirect speech: “Where do you live?” the stranger asked me.",
+        "options": [
+          "The stranger asked me where did I live.",
+          "The stranger asked me where I lived.",
+          "The stranger asked me where I live.",
+          "The stranger asked me where do I live."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: The stranger asked me where I lived."
+      },
+      {
+        "id": "eng-mod4-007",
+        "topic": "Direct and Indirect (Reported) Speech",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to indirect speech: Chinedu said, “I bought this wristwatch last week.”",
+        "options": [
+          "Chinedu said that he bought that wristwatch last week.",
+          "Chinedu said that he had bought that wristwatch the previous week.",
+          "Chinedu said that he has bought this wristwatch the previous week.",
+          "Chinedu said that I had bought that wristwatch the week before."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Chinedu said that he had bought that wristwatch the previous week."
+      },
+      {
+        "id": "eng-mod4-008",
+        "topic": "Direct and Indirect (Reported) Speech",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to indirect speech: Our science teacher said, “The sun rises in the east.”",
+        "options": [
+          "Our science teacher said that the sun rose in the east.",
+          "Our science teacher said that the sun rises in the east.",
+          "Our science teacher said that the sun had risen in the east.",
+          "Our science teacher said that the sun is rising in the east."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Our science teacher said that the sun rises in the east."
+      },
+      {
+        "id": "eng-mod4-009",
+        "topic": "Direct and Indirect (Reported) Speech",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "In indirect speech, “here” normally changes to ________.",
+        "options": [
+          "now",
+          "there",
+          "then",
+          "that"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: there"
+      },
+      {
+        "id": "eng-mod4-010",
+        "topic": "Direct and Indirect (Reported) Speech",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to direct speech: Bola said that she could swim across the river.",
+        "options": [
+          "Bola said, “I could swim across the river.”",
+          "Bola said, “I can swim across the river.”",
+          "Bola said, “She can swim across the river.”",
+          "Bola said, “I will swim across the river.”"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Bola said, “I can swim across the river.”"
+      },
+      {
+        "id": "eng-mod4-011",
+        "topic": "Direct and Indirect (Reported) Speech",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to indirect speech: “Please lend me your ruler,” Ngozi said to Tunde.",
+        "options": [
+          "Ngozi begged Tunde lend her his ruler.",
+          "Ngozi requested Tunde to lend her his ruler.",
+          "Ngozi requested Tunde to lend me your ruler.",
+          "Ngozi asked Tunde please lend her his ruler."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Ngozi requested Tunde to lend her his ruler."
+      },
+      {
+        "id": "eng-mod4-012",
+        "topic": "Direct and Indirect (Reported) Speech",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to indirect speech: Mother said, “I am cooking jollof rice now.”",
+        "options": [
+          "Mother said that she is cooking jollof rice then.",
+          "Mother said that she was cooking jollof rice then.",
+          "Mother said that she was cooking jollof rice now.",
+          "Mother said that I was cooking jollof rice then."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Mother said that she was cooking jollof rice then."
+      },
+      {
+        "id": "eng-mod4-013",
+        "topic": "Direct and Indirect (Reported) Speech",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to indirect speech: “Why are you crying?” the nurse asked the little girl.",
+        "options": [
+          "The nurse asked the little girl why was she crying.",
+          "The nurse asked the little girl why she was crying.",
+          "The nurse asked the little girl why is she crying.",
+          "The nurse asked the little girl why she had cried."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: The nurse asked the little girl why she was crying."
+      },
+      {
+        "id": "eng-mod4-014",
+        "topic": "Direct and Indirect (Reported) Speech",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "In reported speech, “these” changes to ________.",
+        "options": [
+          "this",
+          "that",
+          "those",
+          "them"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: those"
+      },
+      {
+        "id": "eng-mod4-015",
+        "topic": "Direct and Indirect (Reported) Speech",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to indirect speech: “We have won the inter-house sports trophy!” the students shouted.",
+        "options": [
+          "The students shouted that they have won the inter-house sports trophy.",
+          "The students shouted that they had won the inter-house sports trophy.",
+          "The students shouted that we had won the inter-house sports trophy.",
+          "The students shouted that they won the inter-house sports trophy."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: The students shouted that they had won the inter-house sports trophy."
+      },
+      {
+        "id": "eng-mod4-016",
+        "topic": "Direct and Indirect (Reported) Speech",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to indirect speech: The principal said, “Every student must obey the school rules.”",
+        "options": [
+          "The principal said that every student had to obey the school rules.",
+          "The principal said that every student will obey the school rules.",
+          "The principal said that every student obeys the school rules.",
+          "The principal said that every student is obeying the school rules."
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: The principal said that every student had to obey the school rules."
+      },
+      {
+        "id": "eng-mod4-017",
+        "topic": "Direct and Indirect (Reported) Speech",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which punctuation mark is removed when changing direct speech into indirect speech?",
+        "options": [
+          "Full stop (.)",
+          "Quotation marks (“ ”)",
+          "Comma (,)",
+          "Apostrophe (’)"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Quotation marks (“ ”)"
+      },
+      {
+        "id": "eng-mod4-018",
+        "topic": "Direct and Indirect (Reported) Speech",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to indirect speech: “Did you see my textbook?” Musa asked.",
+        "options": [
+          "Musa asked if I saw his textbook.",
+          "Musa asked if I had seen his textbook.",
+          "Musa asked did I see his textbook.",
+          "Musa asked if I have seen his textbook."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Musa asked if I had seen his textbook."
+      },
+      {
+        "id": "eng-mod4-019",
+        "topic": "Direct and Indirect (Reported) Speech",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to direct speech: She told me that she was going to Warri the following day.",
+        "options": [
+          "She said to me, “I am going to Warri tomorrow.”",
+          "She said to me, “I was going to Warri tomorrow.”",
+          "She said to me, “She is going to Warri the following day.”",
+          "She said to me, “I will go to Warri yesterday.”"
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: She said to me, “I am going to Warri tomorrow.”"
+      },
+      {
+        "id": "eng-mod4-020",
+        "topic": "Direct and Indirect (Reported) Speech",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to indirect speech: “Open your books to page twenty,” the teacher told the class.",
+        "options": [
+          "The teacher told the class open their books to page twenty.",
+          "The teacher told the class to open their books to page twenty.",
+          "The teacher told the class that open their books to page twenty.",
+          "The teacher told the class opening their books to page twenty."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: The teacher told the class to open their books to page twenty."
+      },
+      {
+        "id": "eng-mod4-021",
+        "topic": "Question Tags",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "She is a brilliant student, ________?",
+        "options": [
+          "is she",
+          "isn't she",
+          "doesn't she",
+          "wasn't she"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: isn't she"
+      },
+      {
+        "id": "eng-mod4-022",
+        "topic": "Question Tags",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "They haven't arrived from Lagos yet, ________?",
+        "options": [
+          "haven't they",
+          "have they",
+          "did they",
+          "don't they"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: have they"
+      },
+      {
+        "id": "eng-mod4-023",
+        "topic": "Question Tags",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Emeka plays football every evening, ________?",
+        "options": [
+          "isn't he",
+          "doesn't he",
+          "didn't he",
+          "does he"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: doesn't he"
+      },
+      {
+        "id": "eng-mod4-024",
+        "topic": "Question Tags",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "You didn't break the laboratory beaker, ________?",
+        "options": [
+          "didn't you",
+          "did you",
+          "do you",
+          "were you"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: did you"
+      },
+      {
+        "id": "eng-mod4-025",
+        "topic": "Question Tags",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "I am your class prefect, ________?",
+        "options": [
+          "amn't I",
+          "aren't I",
+          "isn't I",
+          "am I"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: aren't I"
+      },
+      {
+        "id": "eng-mod4-026",
+        "topic": "Question Tags",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Let's go to the school library now, ________?",
+        "options": [
+          "will we",
+          "shall we",
+          "don't we",
+          "aren't we"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: shall we"
+      },
+      {
+        "id": "eng-mod4-027",
+        "topic": "Question Tags",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Close the classroom door quietly, ________?",
+        "options": [
+          "don't you",
+          "will you",
+          "aren't you",
+          "do you"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: will you"
+      },
+      {
+        "id": "eng-mod4-028",
+        "topic": "Question Tags",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Nobody came to school late today, ________?",
+        "options": [
+          "didn't they",
+          "did they",
+          "did he",
+          "didn't he"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: did they"
+      },
+      {
+        "id": "eng-mod4-029",
+        "topic": "Question Tags",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "She can speak French fluently, ________?",
+        "options": [
+          "can she",
+          "can't she",
+          "couldn't she",
+          "doesn't she"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: can't she"
+      },
+      {
+        "id": "eng-mod4-030",
+        "topic": "Question Tags",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "We shouldn't disobey our parents, ________?",
+        "options": [
+          "shouldn't we",
+          "should we",
+          "shall we",
+          "must we"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: should we"
+      },
+      {
+        "id": "eng-mod4-031",
+        "topic": "Question Tags",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The students wrote their mock examination yesterday, ________?",
+        "options": [
+          "don't they",
+          "didn't they",
+          "did they",
+          "weren't they"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: didn't they"
+      },
+      {
+        "id": "eng-mod4-032",
+        "topic": "Question Tags",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Bola hardly ever misses morning assembly, ________?",
+        "options": [
+          "doesn't she",
+          "does she",
+          "did she",
+          "is she"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: does she"
+      },
+      {
+        "id": "eng-mod4-033",
+        "topic": "Question Tags",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "There are thirty desks in our classroom, ________?",
+        "options": [
+          "are there",
+          "aren't there",
+          "isn't there",
+          "don't there"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: aren't there"
+      },
+      {
+        "id": "eng-mod4-034",
+        "topic": "Question Tags",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "He won't forget to bring the register tomorrow, ________?",
+        "options": [
+          "won't he",
+          "will he",
+          "would he",
+          "does he"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: will he"
+      },
+      {
+        "id": "eng-mod4-035",
+        "topic": "Question Tags",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Your parents live in Benin City, ________?",
+        "options": [
+          "aren't they",
+          "don't they",
+          "didn't they",
+          "do they"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: don't they"
+      },
+      {
+        "id": "eng-mod4-036",
+        "topic": "Question Tags",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Nothing was stolen from the staffroom, ________?",
+        "options": [
+          "wasn't it",
+          "was it",
+          "were they",
+          "weren't they"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: was it"
+      },
+      {
+        "id": "eng-mod4-037",
+        "topic": "Question Tags",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "She has never been to Abuja before, ________?",
+        "options": [
+          "hasn't she",
+          "has she",
+          "did she",
+          "didn't she"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: has she"
+      },
+      {
+        "id": "eng-mod4-038",
+        "topic": "Question Tags",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "You would help me with my homework, ________?",
+        "options": [
+          "won't you",
+          "wouldn't you",
+          "would you",
+          "didn't you"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: wouldn't you"
+      },
+      {
+        "id": "eng-mod4-039",
+        "topic": "Question Tags",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Everyone enjoyed the inter-house sports competition, ________?",
+        "options": [
+          "didn't he",
+          "didn't they",
+          "did they",
+          "don't they"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: didn't they"
+      },
+      {
+        "id": "eng-mod4-040",
+        "topic": "Question Tags",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "My sister wasn't at home when you called, ________?",
+        "options": [
+          "wasn't she",
+          "was she",
+          "is she",
+          "did she"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: was she"
+      },
+      {
+        "id": "eng-mod4-041",
+        "topic": "Word Formation / Morphology",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which prefix can be added to the word “obey” to form its opposite?",
+        "options": [
+          "un-",
+          "dis-",
+          "mis-",
+          "pre-"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: dis-"
+      },
+      {
+        "id": "eng-mod4-042",
+        "topic": "Word Formation / Morphology",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Adding the prefix “mis-” to the verb “understand” changes its meaning to ________.",
+        "options": [
+          "understand again",
+          "understand wrongly",
+          "understand before",
+          "not understand at all"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: understand wrongly"
+      },
+      {
+        "id": "eng-mod4-043",
+        "topic": "Word Formation / Morphology",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which suffix turns the adjective “kind” into an abstract noun?",
+        "options": [
+          "-ly",
+          "-ness",
+          "-ful",
+          "-less"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: -ness"
+      },
+      {
+        "id": "eng-mod4-044",
+        "topic": "Word Formation / Morphology",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "What is the correct negative prefix for the word “legible”?",
+        "options": [
+          "un-",
+          "il-",
+          "ir-",
+          "im-"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: il-"
+      },
+      {
+        "id": "eng-mod4-045",
+        "topic": "Word Formation / Morphology",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the correct word to complete the sentence: “Because of his ________, the referee sent him off the pitch.”",
+        "options": [
+          "discipline",
+          "indiscipline",
+          "undiscipline",
+          "misdiscipline"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: indiscipline"
+      },
+      {
+        "id": "eng-mod4-046",
+        "topic": "Word Formation / Morphology",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Adding the prefix “re-” to the word “write” means to ________.",
+        "options": [
+          "write wrongly",
+          "write again",
+          "stop writing",
+          "write before"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: write again"
+      },
+      {
+        "id": "eng-mod4-047",
+        "topic": "Word Formation / Morphology",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which suffix converts the verb “teach” into a noun referring to a person?",
+        "options": [
+          "-or",
+          "-er",
+          "-ist",
+          "-ian"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: -er"
+      },
+      {
+        "id": "eng-mod4-048",
+        "topic": "Word Formation / Morphology",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the correct prefix for “responsible” to mean not responsible:",
+        "options": [
+          "un-",
+          "ir-",
+          "il-",
+          "dis-"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: ir-"
+      },
+      {
+        "id": "eng-mod4-049",
+        "topic": "Word Formation / Morphology",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The suffix “-less” in the word “careless” means ________.",
+        "options": [
+          "full of",
+          "without",
+          "capable of",
+          "in the manner of"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: without"
+      },
+      {
+        "id": "eng-mod4-050",
+        "topic": "Word Formation / Morphology",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which word is formed by adding a prefix meaning “before”?",
+        "options": [
+          "Postwar",
+          "Preview",
+          "Replay",
+          "Mislead"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Preview"
+      },
+      {
+        "id": "eng-mod4-051",
+        "topic": "Word Formation / Morphology",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Turn the noun “danger” into a verb by adding the appropriate prefix:",
+        "options": [
+          "undanger",
+          "endanger",
+          "disdanger",
+          "indanger"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: endanger"
+      },
+      {
+        "id": "eng-mod4-052",
+        "topic": "Word Formation / Morphology",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "What is the adjective form of the noun “beauty”?",
+        "options": [
+          "beautify",
+          "beautifully",
+          "beautiful",
+          "beautician"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: beautiful"
+      },
+      {
+        "id": "eng-mod4-053",
+        "topic": "Word Formation / Morphology",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the correct negative prefix for “patient”:",
+        "options": [
+          "unpatient",
+          "impatient",
+          "dispatient",
+          "inpatient"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: impatient"
+      },
+      {
+        "id": "eng-mod4-054",
+        "topic": "Word Formation / Morphology",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Adding the suffix “-ly” to the adjective “quick” changes its word class to a/an ________.",
+        "options": [
+          "noun",
+          "verb",
+          "adverb",
+          "preposition"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: adverb"
+      },
+      {
+        "id": "eng-mod4-055",
+        "topic": "Word Formation / Morphology",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which prefix means “wrongly” or “badly”?",
+        "options": [
+          "re-",
+          "pre-",
+          "mis-",
+          "un-"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: mis-"
+      },
+      {
+        "id": "eng-mod4-056",
+        "topic": "Word Formation / Morphology",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Form a noun from the verb “govern” using a suffix:",
+        "options": [
+          "governable",
+          "government",
+          "governing",
+          "governed"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: government"
+      },
+      {
+        "id": "eng-mod4-057",
+        "topic": "Word Formation / Morphology",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "What is the opposite of “possible” using a prefix?",
+        "options": [
+          "unpossible",
+          "impossible",
+          "dispossible",
+          "irpossible"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: impossible"
+      },
+      {
+        "id": "eng-mod4-058",
+        "topic": "Word Formation / Morphology",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The suffix “-able” in “washable” means ________.",
+        "options": [
+          "unable to be washed",
+          "capable of being washed",
+          "washed again",
+          "without washing"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: capable of being washed"
+      },
+      {
+        "id": "eng-mod4-059",
+        "topic": "Word Formation / Morphology",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the correct word: “The principal warned the students against ________ during the examination.”",
+        "options": [
+          "practice",
+          "malpractice",
+          "unpractice",
+          "dispractice"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: malpractice"
+      },
+      {
+        "id": "eng-mod4-060",
+        "topic": "Word Formation / Morphology",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which of the following words contains both a prefix and a suffix?",
+        "options": [
+          "Happiness",
+          "Uncomfortable",
+          "Rewrite",
+          "Carefulness"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Uncomfortable"
+      },
+      {
+        "id": "eng-mod4-061",
+        "topic": "High-Yield Vocabulary — Synonyms & Antonyms",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the word nearest in meaning (synonym) to the underlined word: The witness gave a candid account of what happened at the scene.",
+        "options": [
+          "false",
+          "frank",
+          "secret",
+          "confusing"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: frank"
+      },
+      {
+        "id": "eng-mod4-062",
+        "topic": "High-Yield Vocabulary — Synonyms & Antonyms",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the word most nearly opposite in meaning (antonym) to the underlined word: Our new principal is a very lenient disciplinarian.",
+        "options": [
+          "kind",
+          "strict",
+          "gentle",
+          "cheerful"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: strict"
+      },
+      {
+        "id": "eng-mod4-063",
+        "topic": "High-Yield Vocabulary — Synonyms & Antonyms",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the synonym for “diligent”: Amina is a diligent student who always tops her class.",
+        "options": [
+          "lazy",
+          "hardworking",
+          "proud",
+          "stubborn"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: hardworking"
+      },
+      {
+        "id": "eng-mod4-064",
+        "topic": "High-Yield Vocabulary — Synonyms & Antonyms",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the antonym for “ancient”: We visited an ancient palace during our excursion.",
+        "options": [
+          "old",
+          "modern",
+          "ruined",
+          "famous"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: modern"
+      },
+      {
+        "id": "eng-mod4-065",
+        "topic": "High-Yield Vocabulary — Synonyms & Antonyms",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the synonym for “mandatory”: Wearing school uniform is mandatory for all JSS3 students.",
+        "options": [
+          "optional",
+          "compulsory",
+          "forbidden",
+          "unnecessary"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: compulsory"
+      },
+      {
+        "id": "eng-mod4-066",
+        "topic": "High-Yield Vocabulary — Synonyms & Antonyms",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the antonym for “generous”: The wealthy businessman is known for being generous to the poor.",
+        "options": [
+          "kind",
+          "stingy",
+          "humble",
+          "honest"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: stingy"
+      },
+      {
+        "id": "eng-mod4-067",
+        "topic": "High-Yield Vocabulary — Synonyms & Antonyms",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the synonym for “commence”: The BECE examination will commence next Monday.",
+        "options": [
+          "end",
+          "begin",
+          "postpone",
+          "cancel"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: begin"
+      },
+      {
+        "id": "eng-mod4-068",
+        "topic": "High-Yield Vocabulary — Synonyms & Antonyms",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the antonym for “transparent”: The glass window is completely transparent.",
+        "options": [
+          "clear",
+          "opaque",
+          "fragile",
+          "shiny"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: opaque"
+      },
+      {
+        "id": "eng-mod4-069",
+        "topic": "High-Yield Vocabulary — Synonyms & Antonyms",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the synonym for “reluctant”: He was reluctant to admit his mistake before the panel.",
+        "options": [
+          "eager",
+          "unwilling",
+          "excited",
+          "quick"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: unwilling"
+      },
+      {
+        "id": "eng-mod4-070",
+        "topic": "High-Yield Vocabulary — Synonyms & Antonyms",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the antonym for “artificial”: She decorated the sitting room with artificial flowers.",
+        "options": [
+          "plastic",
+          "natural",
+          "beautiful",
+          "expensive"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: natural"
+      },
+      {
+        "id": "eng-mod4-071",
+        "topic": "High-Yield Vocabulary — Synonyms & Antonyms",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the synonym for “perilous”: Crossing the flooded river in a small canoe is perilous.",
+        "options": [
+          "safe",
+          "dangerous",
+          "easy",
+          "exciting"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: dangerous"
+      },
+      {
+        "id": "eng-mod4-072",
+        "topic": "High-Yield Vocabulary — Synonyms & Antonyms",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the antonym for “scarce”: Clean drinking water is scarce during the dry season.",
+        "options": [
+          "rare",
+          "abundant",
+          "dirty",
+          "expensive"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: abundant"
+      },
+      {
+        "id": "eng-mod4-073",
+        "topic": "High-Yield Vocabulary — Synonyms & Antonyms",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the synonym for “timid”: The timid boy could not speak in front of the assembly.",
+        "options": [
+          "bold",
+          "shy",
+          "clever",
+          "noisy"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: shy"
+      },
+      {
+        "id": "eng-mod4-074",
+        "topic": "High-Yield Vocabulary — Synonyms & Antonyms",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the antonym for “victory”: Our school team celebrated their victory in the debate.",
+        "options": [
+          "triumph",
+          "defeat",
+          "award",
+          "effort"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: defeat"
+      },
+      {
+        "id": "eng-mod4-075",
+        "topic": "High-Yield Vocabulary — Synonyms & Antonyms",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the synonym for “frigid”: Travellers need warm jackets in frigid weather.",
+        "options": [
+          "hot",
+          "freezing",
+          "humid",
+          "windy"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: freezing"
+      },
+      {
+        "id": "eng-mod4-076",
+        "topic": "High-Yield Vocabulary — Synonyms & Antonyms",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the antonym for “expand”: Metals expand when they are heated.",
+        "options": [
+          "grow",
+          "contract",
+          "melt",
+          "shine"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: contract"
+      },
+      {
+        "id": "eng-mod4-077",
+        "topic": "High-Yield Vocabulary — Synonyms & Antonyms",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the synonym for “benevolent”: A benevolent donor paid the school fees for ten orphans.",
+        "options": [
+          "cruel",
+          "charitable",
+          "selfish",
+          "greedy"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: charitable"
+      },
+      {
+        "id": "eng-mod4-078",
+        "topic": "High-Yield Vocabulary — Synonyms & Antonyms",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the antonym for “innocent”: The judge declared the accused person innocent of the crime.",
+        "options": [
+          "honest",
+          "guilty",
+          "free",
+          "truthful"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: guilty"
+      },
+      {
+        "id": "eng-mod4-079",
+        "topic": "High-Yield Vocabulary — Synonyms & Antonyms",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the synonym for “postpone”: The sports committee decided to postpone the match due to heavy rain.",
+        "options": [
+          "cancel",
+          "defer",
+          "start",
+          "rush"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: defer"
+      },
+      {
+        "id": "eng-mod4-080",
+        "topic": "High-Yield Vocabulary — Synonyms & Antonyms",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the antonym for “optimistic”: Despite the challenges, she remained optimistic about passing the exam.",
+        "options": [
+          "hopeful",
+          "pessimistic",
+          "confident",
+          "cheerful"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: pessimistic"
+      },
+      {
+        "id": "eng-mod4-081",
+        "topic": "Idioms & Figurative Expressions",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "To “let the cat out of the bag” means to ________.",
+        "options": [
+          "free a trapped animal",
+          "reveal a secret accidentally",
+          "cause trouble in class",
+          "lose something valuable"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: reveal a secret accidentally"
+      },
+      {
+        "id": "eng-mod4-082",
+        "topic": "Idioms & Figurative Expressions",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "When Tunde said he passed the exam “by the skin of his teeth,” he meant he ________.",
+        "options": [
+          "scored the highest mark",
+          "barely managed to pass",
+          "failed woefully",
+          "cheated during the exam"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: barely managed to pass"
+      },
+      {
+        "id": "eng-mod4-083",
+        "topic": "Idioms & Figurative Expressions",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "My father told me to “burn the midnight oil” before my BECE. This means I should ________.",
+        "options": [
+          "waste kerosene at night",
+          "study late into the night",
+          "sleep early every evening",
+          "switch off all the lights"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: study late into the night"
+      },
+      {
+        "id": "eng-mod4-084",
+        "topic": "Idioms & Figurative Expressions",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "To “hit the nail on the head” means to ________.",
+        "options": [
+          "hurt oneself with a hammer",
+          "say or do something that is exactly right",
+          "build a wooden house",
+          "make a serious mistake"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: say or do something that is exactly right"
+      },
+      {
+        "id": "eng-mod4-085",
+        "topic": "Idioms & Figurative Expressions",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "After the long journey, the tired students decided to “call it a day.” This means they decided to ________.",
+        "options": [
+          "check the calendar",
+          "stop working or travelling for the rest of the day",
+          "wake up early",
+          "celebrate their arrival"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: stop working or travelling for the rest of the day"
+      },
+      {
+        "id": "eng-mod4-086",
+        "topic": "Idioms & Figurative Expressions",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "If someone is “on cloud nine,” how are they feeling?",
+        "options": [
+          "Very sad and lonely",
+          "Extremely happy and excited",
+          "Confused and lost",
+          "Very angry"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Extremely happy and excited"
+      },
+      {
+        "id": "eng-mod4-087",
+        "topic": "Idioms & Figurative Expressions",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Buying that broken bicycle was a “white elephant” for him. A white elephant is ________.",
+        "options": [
+          "a rare zoo animal",
+          "a costly possession that is useless or troublesome",
+          "a very cheap bargain",
+          "a lucky charm"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: a costly possession that is useless or troublesome"
+      },
+      {
+        "id": "eng-mod4-088",
+        "topic": "Idioms & Figurative Expressions",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The teacher advised the quarrelling boys to “bury the hatchet.” This means they should ________.",
+        "options": [
+          "hide their farming tools",
+          "make peace and end their quarrel",
+          "continue fighting outside",
+          "report each other to the principal"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: make peace and end their quarrel"
+      },
+      {
+        "id": "eng-mod4-089",
+        "topic": "Idioms & Figurative Expressions",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "It was “raining cats and dogs” yesterday evening. This means it was ________.",
+        "options": [
+          "raining very heavily",
+          "drizzling lightly",
+          "sunny and windy",
+          "animals were falling from the sky"
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: raining very heavily"
+      },
+      {
+        "id": "eng-mod4-090",
+        "topic": "Idioms & Figurative Expressions",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "To “spill the beans” means to ________.",
+        "options": [
+          "waste food in the kitchen",
+          "disclose confidential information",
+          "plant crops on the farm",
+          "clean the dining table"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: disclose confidential information"
+      },
+      {
+        "id": "eng-mod4-091",
+        "topic": "Idioms & Figurative Expressions",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "She was caught “red-handed” taking money from the drawer. This means she was caught ________.",
+        "options": [
+          "with paint on her hands",
+          "in the very act of committing the offence",
+          "several days after the theft",
+          "by mistake"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: in the very act of committing the offence"
+      },
+      {
+        "id": "eng-mod4-092",
+        "topic": "Idioms & Figurative Expressions",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Don't worry about the bully; his “bark is worse than his bite.” This means he ________.",
+        "options": [
+          "keeps a fierce dog",
+          "sounds threatening but is actually harmless",
+          "is very dangerous",
+          "bites people when angry"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: sounds threatening but is actually harmless"
+      },
+      {
+        "id": "eng-mod4-093",
+        "topic": "Idioms & Figurative Expressions",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "To “face the music” means to ________.",
+        "options": [
+          "attend a school concert",
+          "accept the unpleasant consequences of one's actions",
+          "play a musical instrument",
+          "run away from punishment"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: accept the unpleasant consequences of one's actions"
+      },
+      {
+        "id": "eng-mod4-094",
+        "topic": "Idioms & Figurative Expressions",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Obi is the “black sheep” of his family. This means he is ________.",
+        "options": [
+          "the darkest in complexion",
+          "a member who brings disgrace or trouble to the family",
+          "the wealthiest child",
+          "a shepherd"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: a member who brings disgrace or trouble to the family"
+      },
+      {
+        "id": "eng-mod4-095",
+        "topic": "Idioms & Figurative Expressions",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Passing English Language is “a piece of cake” for Ngozi. This means it is ________.",
+        "options": [
+          "very sweet to eat",
+          "very easy to do",
+          "extremely difficult",
+          "impossible"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: very easy to do"
+      },
+      {
+        "id": "eng-mod4-096",
+        "topic": "Idioms & Figurative Expressions",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "To “sit on the fence” during an argument means to ________.",
+        "options": [
+          "climb over the school wall",
+          "refuse to take sides",
+          "support the winner",
+          "start a fight"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: refuse to take sides"
+      },
+      {
+        "id": "eng-mod4-097",
+        "topic": "Idioms & Figurative Expressions",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The sudden announcement came “out of the blue.” This means it happened ________.",
+        "options": [
+          "in the sky",
+          "completely unexpectedly",
+          "after much warning",
+          "during the daytime"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: completely unexpectedly"
+      },
+      {
+        "id": "eng-mod4-098",
+        "topic": "Idioms & Figurative Expressions",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "To “beat about the bush” means to ________.",
+        "options": [
+          "hunt for animals in the forest",
+          "avoid talking directly about the main issue",
+          "clear the school compound",
+          "speak very clearly"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: avoid talking directly about the main issue"
+      },
+      {
+        "id": "eng-mod4-099",
+        "topic": "Idioms & Figurative Expressions",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Our school football team won the trophy “hands down.” This means they won ________.",
+        "options": [
+          "by cheating",
+          "easily and decisively",
+          "after a difficult penalty shootout",
+          "by luck"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: easily and decisively"
+      },
+      {
+        "id": "eng-mod4-100",
+        "topic": "Idioms & Figurative Expressions",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "To “keep an eye on” something means to ________.",
+        "options": [
+          "close one eye",
+          "watch or guard it carefully",
+          "ignore it completely",
+          "stare at it angrily"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: watch or guard it carefully"
+      }
+    ]
+  }
+}
