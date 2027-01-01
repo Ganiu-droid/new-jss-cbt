@@ -1,0 +1,1710 @@
+{
+  "subject": "English Language",
+  "exam": "BECE",
+  "module": "Module 2: Rule of Concord & Sentence Structure",
+  "passages": {},
+  "subjects": {
+    "English Language": [
+      {
+        "id": "eng-mod2-001",
+        "topic": "Sentence Fundamentals",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the simple subject in the sentence: “The brilliant JSS3 students of our school won the national quiz.”",
+        "options": [
+          "The brilliant JSS3 students",
+          "students",
+          "school",
+          "national quiz"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: students"
+      },
+      {
+        "id": "eng-mod2-002",
+        "topic": "Sentence Fundamentals",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "What is the complete subject in the sentence: “A stray brown dog barked loudly at the stranger.”",
+        "options": [
+          "dog",
+          "A stray brown dog",
+          "barked loudly",
+          "at the stranger"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: A stray brown dog"
+      },
+      {
+        "id": "eng-mod2-003",
+        "topic": "Sentence Fundamentals",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the simple predicate in: “My elder brother studies engineering at the university.”",
+        "options": [
+          "My elder brother",
+          "studies",
+          "studies engineering",
+          "at the university"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: studies"
+      },
+      {
+        "id": "eng-mod2-004",
+        "topic": "Sentence Fundamentals",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "What is the complete predicate in: “The heavy rain flooded the entire street yesterday.”",
+        "options": [
+          "The heavy rain",
+          "flooded",
+          "flooded the entire street yesterday",
+          "the entire street yesterday"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: flooded the entire street yesterday"
+      },
+      {
+        "id": "eng-mod2-005",
+        "topic": "Sentence Fundamentals",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "In the sentence “Running across the field is good exercise,” what is the complete subject?",
+        "options": [
+          "Running",
+          "field",
+          "Running across the field",
+          "good exercise"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: Running across the field"
+      },
+      {
+        "id": "eng-mod2-006",
+        "topic": "Sentence Fundamentals",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the simple subject in: “Every member of the school choir sang melodiously.”",
+        "options": [
+          "Every member",
+          "member",
+          "choir",
+          "sang"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: member"
+      },
+      {
+        "id": "eng-mod2-007",
+        "topic": "Sentence Fundamentals",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which part of the sentence “The tall man in the blue suit is our new principal” is the complete predicate?",
+        "options": [
+          "The tall man in the blue suit",
+          "is",
+          "is our new principal",
+          "our new principal"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: is our new principal"
+      },
+      {
+        "id": "eng-mod2-008",
+        "topic": "Sentence Fundamentals",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the simple predicate in: “The playful kittens have been sleeping on the mat.”",
+        "options": [
+          "sleeping",
+          "have been sleeping",
+          "kittens",
+          "on the mat"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: have been sleeping"
+      },
+      {
+        "id": "eng-mod2-009",
+        "topic": "Sentence Fundamentals",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "In an imperative sentence like “Close the door immediately,” what is the simple subject?",
+        "options": [
+          "Close",
+          "door",
+          "You (understood)",
+          "immediately"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: You (understood)"
+      },
+      {
+        "id": "eng-mod2-010",
+        "topic": "Sentence Fundamentals",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "What is the complete subject in: “The old wooden bridge over the river collapsed last night.”",
+        "options": [
+          "bridge",
+          "The old wooden bridge",
+          "The old wooden bridge over the river",
+          "collapsed last night"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: The old wooden bridge over the river"
+      },
+      {
+        "id": "eng-mod2-011",
+        "topic": "Sentence Fundamentals",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the simple subject in: “On the table lies a dusty leather-bound Bible.”",
+        "options": [
+          "table",
+          "lies",
+          "Bible",
+          "dusty"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: Bible"
+      },
+      {
+        "id": "eng-mod2-012",
+        "topic": "Sentence Fundamentals",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "What is the complete predicate in: “Chidinma and her cousins travelled to Calabar for the festival.”",
+        "options": [
+          "Chidinma and her cousins",
+          "travelled",
+          "travelled to Calabar for the festival",
+          "for the festival"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: travelled to Calabar for the festival"
+      },
+      {
+        "id": "eng-mod2-013",
+        "topic": "Sentence Fundamentals",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the compound simple subject in: “Both the teacher and the prefects attended the meeting.”",
+        "options": [
+          "teacher, prefects",
+          "Both the teacher",
+          "attended the meeting",
+          "meeting"
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: teacher, prefects"
+      },
+      {
+        "id": "eng-mod2-014",
+        "topic": "Sentence Fundamentals",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "What is the simple predicate in: “She quickly hid the letter under her pillow.”",
+        "options": [
+          "quickly hid",
+          "hid",
+          "hid the letter",
+          "under her pillow"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: hid"
+      },
+      {
+        "id": "eng-mod2-015",
+        "topic": "Sentence Fundamentals",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "In “The girl with the red ribbon won first prize,” the simple subject is ________.",
+        "options": [
+          "ribbon",
+          "girl",
+          "prize",
+          "The girl"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: girl"
+      },
+      {
+        "id": "eng-mod2-016",
+        "topic": "Sentence Fundamentals",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the complete predicate: “Our school bus always arrives before seven o'clock.”",
+        "options": [
+          "Our school bus",
+          "always arrives before seven o'clock",
+          "arrives",
+          "before seven o'clock"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: always arrives before seven o'clock"
+      },
+      {
+        "id": "eng-mod2-017",
+        "topic": "Sentence Fundamentals",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which word is the simple subject in: “Several cartons of imported milk were donated to the orphanage.”",
+        "options": [
+          "milk",
+          "cartons",
+          "orphanage",
+          "Several cartons"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: cartons"
+      },
+      {
+        "id": "eng-mod2-018",
+        "topic": "Sentence Fundamentals",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "What is the complete subject in: “The noisy crowd outside the stadium cheered wildly.”",
+        "options": [
+          "crowd",
+          "The noisy crowd",
+          "The noisy crowd outside the stadium",
+          "cheered wildly"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: The noisy crowd outside the stadium"
+      },
+      {
+        "id": "eng-mod2-019",
+        "topic": "Sentence Fundamentals",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the simple predicate in: “Did you submit your assignment yesterday?”",
+        "options": [
+          "Did",
+          "submit",
+          "Did submit",
+          "you"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: Did submit"
+      },
+      {
+        "id": "eng-mod2-020",
+        "topic": "Sentence Fundamentals",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "In “Honesty and hard work bring lasting success,” the complete predicate is ________.",
+        "options": [
+          "Honesty and hard work",
+          "bring",
+          "bring lasting success",
+          "lasting success"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: bring lasting success"
+      },
+      {
+        "id": "eng-mod2-021",
+        "topic": "Rules of Subject-Verb Agreement / Concord",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The quality of these mangoes ________ very poor.",
+        "options": [
+          "are",
+          "is",
+          "were",
+          "have been"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: is"
+      },
+      {
+        "id": "eng-mod2-022",
+        "topic": "Rules of Subject-Verb Agreement / Concord",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Bread and butter ________ my favourite breakfast before going to school.",
+        "options": [
+          "are",
+          "is",
+          "were",
+          "have"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: is"
+      },
+      {
+        "id": "eng-mod2-023",
+        "topic": "Rules of Subject-Verb Agreement / Concord",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Neither the principal nor the teachers ________ aware of the sudden change in timetable.",
+        "options": [
+          "was",
+          "is",
+          "were",
+          "has been"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: were"
+      },
+      {
+        "id": "eng-mod2-024",
+        "topic": "Rules of Subject-Verb Agreement / Concord",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Either the boys or their sister ________ responsible for breaking the window.",
+        "options": [
+          "are",
+          "is",
+          "were",
+          "have"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: is"
+      },
+      {
+        "id": "eng-mod2-025",
+        "topic": "Rules of Subject-Verb Agreement / Concord",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Everyone in the two classrooms ________ required to submit a passport photograph.",
+        "options": [
+          "are",
+          "is",
+          "were",
+          "have"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: is"
+      },
+      {
+        "id": "eng-mod2-026",
+        "topic": "Rules of Subject-Verb Agreement / Concord",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Each of the invited guests ________ given a souvenir at the end of the ceremony.",
+        "options": [
+          "were",
+          "was",
+          "are",
+          "have been"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: was"
+      },
+      {
+        "id": "eng-mod2-027",
+        "topic": "Rules of Subject-Verb Agreement / Concord",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The jury ________ divided in their opinions regarding the verdict.",
+        "options": [
+          "was",
+          "were",
+          "is",
+          "has"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: were"
+      },
+      {
+        "id": "eng-mod2-028",
+        "topic": "Rules of Subject-Verb Agreement / Concord",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "My friend and confidant ________ arriving from Abuja this evening.",
+        "options": [
+          "are",
+          "is",
+          "were",
+          "have been"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: is"
+      },
+      {
+        "id": "eng-mod2-029",
+        "topic": "Rules of Subject-Verb Agreement / Concord",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Rice and stew ________ served at every wedding reception in Nigeria.",
+        "options": [
+          "are",
+          "is",
+          "were",
+          "have"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: is"
+      },
+      {
+        "id": "eng-mod2-030",
+        "topic": "Rules of Subject-Verb Agreement / Concord",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Neither the players nor their coach ________ happy with the referee's decision.",
+        "options": [
+          "were",
+          "was",
+          "are",
+          "have been"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: was"
+      },
+      {
+        "id": "eng-mod2-031",
+        "topic": "Rules of Subject-Verb Agreement / Concord",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Somebody ________ left a pair of spectacles on the staffroom table.",
+        "options": [
+          "have",
+          "has",
+          "are",
+          "were"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: has"
+      },
+      {
+        "id": "eng-mod2-032",
+        "topic": "Rules of Subject-Verb Agreement / Concord",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The committee ________ agreed to postpone the annual general meeting. (Acting as one unit)",
+        "options": [
+          "have",
+          "has",
+          "are",
+          "were"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: has"
+      },
+      {
+        "id": "eng-mod2-033",
+        "topic": "Rules of Subject-Verb Agreement / Concord",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Mathematics, unlike other subjects, ________ constant daily practice.",
+        "options": [
+          "require",
+          "requires",
+          "requiring",
+          "have required"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: requires"
+      },
+      {
+        "id": "eng-mod2-034",
+        "topic": "Rules of Subject-Verb Agreement / Concord",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "One of my uncles ________ in Port Harcourt with his family.",
+        "options": [
+          "live",
+          "lives",
+          "living",
+          "have lived"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: lives"
+      },
+      {
+        "id": "eng-mod2-035",
+        "topic": "Rules of Subject-Verb Agreement / Concord",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The principal, together with all the head boys, ________ inspecting the hostels now.",
+        "options": [
+          "are",
+          "is",
+          "were",
+          "have been"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: is"
+      },
+      {
+        "id": "eng-mod2-036",
+        "topic": "Rules of Subject-Verb Agreement / Concord",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "None of the students ________ willing to sweep the classroom after school.",
+        "options": [
+          "were",
+          "was",
+          "are",
+          "have"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: was"
+      },
+      {
+        "id": "eng-mod2-037",
+        "topic": "Rules of Subject-Verb Agreement / Concord",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Ten kilometres ________ a long distance to trek under the hot sun.",
+        "options": [
+          "are",
+          "is",
+          "were",
+          "have been"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: is"
+      },
+      {
+        "id": "eng-mod2-038",
+        "topic": "Rules of Subject-Verb Agreement / Concord",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Either you or I ________ supposed to deliver the welcome address.",
+        "options": [
+          "is",
+          "am",
+          "are",
+          "were"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: am"
+      },
+      {
+        "id": "eng-mod2-039",
+        "topic": "Rules of Subject-Verb Agreement / Concord",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "A flock of birds ________ flying southwards across the sky.",
+        "options": [
+          "are",
+          "is",
+          "were",
+          "have"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: is"
+      },
+      {
+        "id": "eng-mod2-040",
+        "topic": "Rules of Subject-Verb Agreement / Concord",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The police ________ arrested the armed robbers who terrorized the neighbourhood.",
+        "options": [
+          "has",
+          "have",
+          "is",
+          "was"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: have"
+      },
+      {
+        "id": "eng-mod2-041",
+        "topic": "Classification of Sentences",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Classify the sentence by function: “Please pass me the salt on the dining table.”",
+        "options": [
+          "Declarative",
+          "Interrogative",
+          "Imperative",
+          "Exclamatory"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: Imperative"
+      },
+      {
+        "id": "eng-mod2-042",
+        "topic": "Classification of Sentences",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "What type of sentence is: “What a magnificent goal the striker scored!”",
+        "options": [
+          "Declarative",
+          "Interrogative",
+          "Imperative",
+          "Exclamatory"
+        ],
+        "answer": 3,
+        "explanation": "The correct answer is D: Exclamatory"
+      },
+      {
+        "id": "eng-mod2-043",
+        "topic": "Classification of Sentences",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the function of: “Have you completed your BECE registration?”",
+        "options": [
+          "Declarative",
+          "Interrogative",
+          "Imperative",
+          "Exclamatory"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Interrogative"
+      },
+      {
+        "id": "eng-mod2-044",
+        "topic": "Classification of Sentences",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "“Abuja is the Federal Capital Territory of Nigeria.” This is a/an ________ sentence.",
+        "options": [
+          "declarative",
+          "interrogative",
+          "imperative",
+          "exclamatory"
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: declarative"
+      },
+      {
+        "id": "eng-mod2-045",
+        "topic": "Classification of Sentences",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Classify by structure: “The bell rang, and the students rushed out of the classrooms.”",
+        "options": [
+          "Simple",
+          "Compound",
+          "Complex",
+          "Compound-Complex"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Compound"
+      },
+      {
+        "id": "eng-mod2-046",
+        "topic": "Classification of Sentences",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "What is the structure of: “Although it was raining heavily, the football match continued.”",
+        "options": [
+          "Simple",
+          "Compound",
+          "Complex",
+          "Compound-Complex"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: Complex"
+      },
+      {
+        "id": "eng-mod2-047",
+        "topic": "Classification of Sentences",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "“Emeka bought a new textbook yesterday.” This is a ________ sentence.",
+        "options": [
+          "simple",
+          "compound",
+          "complex",
+          "compound-complex"
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: simple"
+      },
+      {
+        "id": "eng-mod2-048",
+        "topic": "Classification of Sentences",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the structure: “When the teacher entered the class, the noise stopped, and everyone sat quietly.”",
+        "options": [
+          "Simple",
+          "Compound",
+          "Complex",
+          "Compound-Complex"
+        ],
+        "answer": 3,
+        "explanation": "The correct answer is D: Compound-Complex"
+      },
+      {
+        "id": "eng-mod2-049",
+        "topic": "Classification of Sentences",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which of the following is an imperative sentence?",
+        "options": [
+          "Do you know the way to the library?",
+          "Stand up when the principal enters!",
+          "How tall you have grown!",
+          "She reads novels every weekend."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Stand up when the principal enters!"
+      },
+      {
+        "id": "eng-mod2-050",
+        "topic": "Classification of Sentences",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Classify by structure: “I wanted to go to the market, but my mother asked me to stay home.”",
+        "options": [
+          "Simple",
+          "Compound",
+          "Complex",
+          "Compound-Complex"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Compound"
+      },
+      {
+        "id": "eng-mod2-051",
+        "topic": "Classification of Sentences",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "“Because she studied diligently, Ngozi passed all her subjects with distinctions.” This is a ________ sentence.",
+        "options": [
+          "simple",
+          "compound",
+          "complex",
+          "compound-complex"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: complex"
+      },
+      {
+        "id": "eng-mod2-052",
+        "topic": "Classification of Sentences",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which sentence is simple in structure?",
+        "options": [
+          "Tunde and Bola washed the car and cleaned the compound.",
+          "Tunde washed the car, while Bola cleaned the compound.",
+          "Tunde washed the car, and Bola cleaned the compound.",
+          "After Tunde washed the car, he rested."
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: Tunde and Bola washed the car and cleaned the compound."
+      },
+      {
+        "id": "eng-mod2-053",
+        "topic": "Classification of Sentences",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Classify by function: “Kindly lend me your ruler for a minute.”",
+        "options": [
+          "Declarative",
+          "Interrogative",
+          "Imperative",
+          "Exclamatory"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: Imperative"
+      },
+      {
+        "id": "eng-mod2-054",
+        "topic": "Classification of Sentences",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "“How could you forget such an important appointment?” This is a/an ________ sentence.",
+        "options": [
+          "declarative",
+          "interrogative",
+          "imperative",
+          "exclamatory"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: interrogative"
+      },
+      {
+        "id": "eng-mod2-055",
+        "topic": "Classification of Sentences",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the structure: “While the choir sang, the congregation clapped, and the pastor smiled.”",
+        "options": [
+          "Simple",
+          "Compound",
+          "Complex",
+          "Compound-Complex"
+        ],
+        "answer": 3,
+        "explanation": "The correct answer is D: Compound-Complex"
+      },
+      {
+        "id": "eng-mod2-056",
+        "topic": "Classification of Sentences",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "A sentence that contains one independent clause and no dependent clauses is a ________ sentence.",
+        "options": [
+          "simple",
+          "compound",
+          "complex",
+          "compound-complex"
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: simple"
+      },
+      {
+        "id": "eng-mod2-057",
+        "topic": "Classification of Sentences",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "A sentence formed by joining two independent clauses with a coordinating conjunction is a ________ sentence.",
+        "options": [
+          "simple",
+          "compound",
+          "complex",
+          "compound-complex"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: compound"
+      },
+      {
+        "id": "eng-mod2-058",
+        "topic": "Classification of Sentences",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Classify by function: “Alas, we missed the last bus to Lagos!”",
+        "options": [
+          "Declarative",
+          "Interrogative",
+          "Imperative",
+          "Exclamatory"
+        ],
+        "answer": 3,
+        "explanation": "The correct answer is D: Exclamatory"
+      },
+      {
+        "id": "eng-mod2-059",
+        "topic": "Classification of Sentences",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the structure: “Unless you apologize to her, she will not forgive you.”",
+        "options": [
+          "Simple",
+          "Compound",
+          "Complex",
+          "Compound-Complex"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: Complex"
+      },
+      {
+        "id": "eng-mod2-060",
+        "topic": "Classification of Sentences",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "“The sun set, and the stars appeared in the dark sky.” This is a ________ sentence.",
+        "options": [
+          "simple",
+          "compound",
+          "complex",
+          "compound-complex"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: compound"
+      },
+      {
+        "id": "eng-mod2-061",
+        "topic": "Phrases & Clauses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which of the following is a phrase and NOT a clause?",
+        "options": [
+          "Because she was late",
+          "Under the big mango tree",
+          "When the rain started",
+          "She cried bitterly"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Under the big mango tree"
+      },
+      {
+        "id": "eng-mod2-062",
+        "topic": "Phrases & Clauses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "A group of words containing a subject and a finite verb is called a ________.",
+        "options": [
+          "phrase",
+          "clause",
+          "preposition",
+          "conjunction"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: clause"
+      },
+      {
+        "id": "eng-mod2-063",
+        "topic": "Phrases & Clauses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the underlined part: “What he said during the meeting surprised everyone.”",
+        "options": [
+          "Noun clause",
+          "Adjective clause",
+          "Adverbial clause",
+          "Prepositional phrase"
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: Noun clause"
+      },
+      {
+        "id": "eng-mod2-064",
+        "topic": "Phrases & Clauses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "In “The boy who won the gold medal is my classmate,” the underlined part is a/an ________.",
+        "options": [
+          "noun clause",
+          "adjective (relative) clause",
+          "adverbial clause",
+          "independent clause"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: adjective (relative) clause"
+      },
+      {
+        "id": "eng-mod2-065",
+        "topic": "Phrases & Clauses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the underlined clause: “We left the stadium before the match ended.”",
+        "options": [
+          "Noun clause",
+          "Adjective clause",
+          "Adverbial clause of time",
+          "Independent clause"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: Adverbial clause of time"
+      },
+      {
+        "id": "eng-mod2-066",
+        "topic": "Phrases & Clauses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which of these is an independent clause?",
+        "options": [
+          "Although she is very young",
+          "If you finish your homework early",
+          "The teacher praised the punctual students",
+          "Which I bought from the bookshop"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: The teacher praised the punctual students"
+      },
+      {
+        "id": "eng-mod2-067",
+        "topic": "Phrases & Clauses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the underlined part: “She hid the money where nobody could find it.”",
+        "options": [
+          "Noun clause",
+          "Adjective clause",
+          "Adverbial clause of place",
+          "Noun phrase"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: Adverbial clause of place"
+      },
+      {
+        "id": "eng-mod2-068",
+        "topic": "Phrases & Clauses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "In “I know that you are telling the truth,” the underlined clause functions as a/an ________.",
+        "options": [
+          "noun clause (object of the verb)",
+          "adjective clause",
+          "adverbial clause of reason",
+          "independent clause"
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: noun clause (object of the verb)"
+      },
+      {
+        "id": "eng-mod2-069",
+        "topic": "Phrases & Clauses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the underlined part: “The house that Jack built has been renovated.”",
+        "options": [
+          "Noun clause",
+          "Adjective (relative) clause",
+          "Adverbial clause",
+          "Prepositional phrase"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Adjective (relative) clause"
+      },
+      {
+        "id": "eng-mod2-070",
+        "topic": "Phrases & Clauses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "“To pass the BECE with flying colours requires serious preparation.” The underlined group of words is a/an ________.",
+        "options": [
+          "infinitive phrase",
+          "adverbial clause",
+          "relative clause",
+          "independent clause"
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: infinitive phrase"
+      },
+      {
+        "id": "eng-mod2-071",
+        "topic": "Phrases & Clauses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the underlined clause: “He failed the test because he did not study.”",
+        "options": [
+          "Noun clause",
+          "Adjective clause",
+          "Adverbial clause of reason",
+          "Independent clause"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: Adverbial clause of reason"
+      },
+      {
+        "id": "eng-mod2-072",
+        "topic": "Phrases & Clauses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which word typically introduces an adjective (relative) clause?",
+        "options": [
+          "Because",
+          "Although",
+          "Whose",
+          "Unless"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: Whose"
+      },
+      {
+        "id": "eng-mod2-073",
+        "topic": "Phrases & Clauses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "In “Whoever breaks the school rules will be punished,” the underlined clause is a/an ________.",
+        "options": [
+          "noun clause (subject of the verb)",
+          "adjective clause",
+          "adverbial clause of condition",
+          "prepositional phrase"
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: noun clause (subject of the verb)"
+      },
+      {
+        "id": "eng-mod2-074",
+        "topic": "Phrases & Clauses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the underlined part: “She walked as if she had injured her ankle.”",
+        "options": [
+          "Noun clause",
+          "Adjective clause",
+          "Adverbial clause of manner",
+          "Noun phrase"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: Adverbial clause of manner"
+      },
+      {
+        "id": "eng-mod2-075",
+        "topic": "Phrases & Clauses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which of the following is a dependent clause?",
+        "options": [
+          "The dog barked all night.",
+          "Singing in the rain.",
+          "Until the principal arrives.",
+          "Across the busy expressway."
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: Until the principal arrives."
+      },
+      {
+        "id": "eng-mod2-076",
+        "topic": "Phrases & Clauses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "In “The reason why he resigned remains a mystery,” the underlined part is a/an ________.",
+        "options": [
+          "noun clause",
+          "adjective (relative) clause",
+          "adverbial clause of reason",
+          "independent clause"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: adjective (relative) clause"
+      },
+      {
+        "id": "eng-mod2-077",
+        "topic": "Phrases & Clauses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the underlined phrase: “The girl with the blue backpack is my cousin.”",
+        "options": [
+          "Prepositional phrase",
+          "Adverbial clause",
+          "Noun clause",
+          "Relative clause"
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: Prepositional phrase"
+      },
+      {
+        "id": "eng-mod2-078",
+        "topic": "Phrases & Clauses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "“You can sit wherever you like.” The underlined part is a/an ________.",
+        "options": [
+          "noun clause",
+          "adjective clause",
+          "adverbial clause of place",
+          "independent clause"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: adverbial clause of place"
+      },
+      {
+        "id": "eng-mod2-079",
+        "topic": "Phrases & Clauses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the underlined part: “My greatest wish is that all my students succeed.”",
+        "options": [
+          "Noun clause",
+          "Adjective clause",
+          "Adverbial clause",
+          "Prepositional phrase"
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: Noun clause"
+      },
+      {
+        "id": "eng-mod2-080",
+        "topic": "Phrases & Clauses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "A clause that cannot stand alone to make complete sense is called a ________ clause.",
+        "options": [
+          "main",
+          "principal",
+          "dependent (subordinate)",
+          "coordinate"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: dependent (subordinate)"
+      },
+      {
+        "id": "eng-mod2-081",
+        "topic": "Punctuation & Capitalization Mechanics",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the sentence with the correct comma usage in a series:",
+        "options": [
+          "I bought yams, plantains, tomatoes and, onions.",
+          "I bought yams, plantains, tomatoes, and onions.",
+          "I bought, yams, plantains, tomatoes and onions.",
+          "I bought yams plantains, tomatoes, and onions."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: I bought yams, plantains, tomatoes, and onions."
+      },
+      {
+        "id": "eng-mod2-082",
+        "topic": "Punctuation & Capitalization Mechanics",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which sentence correctly punctuates an introductory dependent clause?",
+        "options": [
+          "When the bell rang the students lined up.",
+          "When the bell rang, the students lined up.",
+          "When, the bell rang the students lined up.",
+          "When the bell rang; the students lined up."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: When the bell rang, the students lined up."
+      },
+      {
+        "id": "eng-mod2-083",
+        "topic": "Punctuation & Capitalization Mechanics",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the correctly punctuated direct speech:",
+        "options": [
+          "“I will visit you tomorrow” said Chioma.",
+          "“I will visit you tomorrow,” said Chioma.",
+          "“I will visit you tomorrow”, said Chioma.",
+          "“I will visit you tomorrow.” said Chioma."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: “I will visit you tomorrow,” said Chioma."
+      },
+      {
+        "id": "eng-mod2-084",
+        "topic": "Punctuation & Capitalization Mechanics",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which sentence uses the apostrophe for contraction correctly?",
+        "options": [
+          "Its' going to rain this afternoon.",
+          "It's going to rain this afternoon.",
+          "Its going to rain this afternoon.",
+          "It's' going to rain this afternoon."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: It's going to rain this afternoon."
+      },
+      {
+        "id": "eng-mod2-085",
+        "topic": "Punctuation & Capitalization Mechanics",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the sentence with correct capitalization:",
+        "options": [
+          "My uncle lives in kano near river challawa.",
+          "My Uncle lives in Kano near river Challawa.",
+          "My uncle lives in Kano near River Challawa.",
+          "My uncle lives in kano near River challawa."
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: My uncle lives in Kano near River Challawa."
+      },
+      {
+        "id": "eng-mod2-086",
+        "topic": "Punctuation & Capitalization Mechanics",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which sentence uses the possessive apostrophe correctly?",
+        "options": [
+          "Who's textbook is lying on the floor?",
+          "Whose textbook is lying on the floor?",
+          "Whos' textbook is lying on the floor?",
+          "Whose's textbook is lying on the floor?"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Whose textbook is lying on the floor?"
+      },
+      {
+        "id": "eng-mod2-087",
+        "topic": "Punctuation & Capitalization Mechanics",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the correctly punctuated sentence:",
+        "options": [
+          "Lagos, the commercial capital of Nigeria, is very busy.",
+          "Lagos the commercial capital of Nigeria, is very busy.",
+          "Lagos, the commercial capital of Nigeria is very busy.",
+          "Lagos; the commercial capital of Nigeria; is very busy."
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: Lagos, the commercial capital of Nigeria, is very busy."
+      },
+      {
+        "id": "eng-mod2-088",
+        "topic": "Punctuation & Capitalization Mechanics",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the correct contraction for “they are”:",
+        "options": [
+          "their",
+          "there",
+          "they're",
+          "theyre"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: they're"
+      },
+      {
+        "id": "eng-mod2-089",
+        "topic": "Punctuation & Capitalization Mechanics",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which sentence has correct capitalization for days, months, and languages?",
+        "options": [
+          "We have english and french classes every friday in october.",
+          "We have English and French classes every Friday in October.",
+          "We have English and french classes every Friday in october.",
+          "We have english and French classes every friday in October."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: We have English and French classes every Friday in October."
+      },
+      {
+        "id": "eng-mod2-090",
+        "topic": "Punctuation & Capitalization Mechanics",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the correctly punctuated direct speech with a question:",
+        "options": [
+          "The teacher asked, “Have you done your homework”?",
+          "The teacher asked, “Have you done your homework?”",
+          "The teacher asked “Have you done your homework?”",
+          "The teacher asked, “have you done your homework?”"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: The teacher asked, “Have you done your homework?”"
+      },
+      {
+        "id": "eng-mod2-091",
+        "topic": "Punctuation & Capitalization Mechanics",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which sentence uses the apostrophe correctly to show joint possession by Tunde and Seyi?",
+        "options": [
+          "Tunde's and Seyi's mother is a doctor.",
+          "Tunde and Seyi's mother is a doctor.",
+          "Tunde and Seyis' mother is a doctor.",
+          "Tundes and Seyis mother is a doctor."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Tunde and Seyi's mother is a doctor."
+      },
+      {
+        "id": "eng-mod2-092",
+        "topic": "Punctuation & Capitalization Mechanics",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the sentence with correct comma placement:",
+        "options": [
+          "However we must leave early to avoid traffic.",
+          "However, we must leave early to avoid traffic.",
+          "However we must, leave early to avoid traffic.",
+          "However; we must leave early, to avoid traffic."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: However, we must leave early to avoid traffic."
+      },
+      {
+        "id": "eng-mod2-093",
+        "topic": "Punctuation & Capitalization Mechanics",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which title is capitalized correctly?",
+        "options": [
+          "things fall apart by chinua achebe",
+          "Things Fall Apart by Chinua Achebe",
+          "Things fall apart by Chinua achebe",
+          "Things Fall apart by chinua Achebe"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Things Fall Apart by Chinua Achebe"
+      },
+      {
+        "id": "eng-mod2-094",
+        "topic": "Punctuation & Capitalization Mechanics",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the sentence with the correct apostrophe:",
+        "options": [
+          "You're uniform is very neat today.",
+          "Your uniform is very neat today.",
+          "Your'e uniform is very neat today.",
+          "Yours' uniform is very neat today."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Your uniform is very neat today."
+      },
+      {
+        "id": "eng-mod2-095",
+        "topic": "Punctuation & Capitalization Mechanics",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which sentence correctly punctuates direct address?",
+        "options": [
+          "Musa please close the windows before leaving.",
+          "Musa, please close the windows before leaving.",
+          "Musa please, close the windows before leaving.",
+          "Musa; please close the windows before leaving."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Musa, please close the windows before leaving."
+      },
+      {
+        "id": "eng-mod2-096",
+        "topic": "Punctuation & Capitalization Mechanics",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the correct contraction for “cannot”:",
+        "options": [
+          "can'ot",
+          "can't",
+          "cant'",
+          "ca'nt"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: can't"
+      },
+      {
+        "id": "eng-mod2-097",
+        "topic": "Punctuation & Capitalization Mechanics",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which sentence has NO capitalization errors?",
+        "options": [
+          "President Tinubu visited Delta State last Tuesday.",
+          "president Tinubu visited delta state last tuesday.",
+          "President tinubu visited Delta state last Tuesday.",
+          "President Tinubu visited delta State last Tuesday."
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: President Tinubu visited Delta State last Tuesday."
+      },
+      {
+        "id": "eng-mod2-098",
+        "topic": "Punctuation & Capitalization Mechanics",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the correctly punctuated split quotation:",
+        "options": [
+          "“If you work hard,” said the principal, “you will succeed.”",
+          "“If you work hard,” said the principal, “You will succeed.”",
+          "“If you work hard” said the principal “you will succeed.”",
+          "“If you work hard,” said the principal “you will succeed.”"
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: “If you work hard,” said the principal, “you will succeed.”"
+      },
+      {
+        "id": "eng-mod2-099",
+        "topic": "Punctuation & Capitalization Mechanics",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which sentence uses the apostrophe correctly for plural nouns ending in -s?",
+        "options": [
+          "The teachers' staffroom was recently painted.",
+          "The teacher's' staffroom was recently painted.",
+          "The teachers staffroom' was recently painted.",
+          "The teachers's staffroom was recently painted."
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: The teachers' staffroom was recently painted."
+      },
+      {
+        "id": "eng-mod2-100",
+        "topic": "Punctuation & Capitalization Mechanics",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the correctly punctuated sentence:",
+        "options": [
+          "Yes I will attend the extra lessons tomorrow.",
+          "Yes, I will attend the extra lessons tomorrow.",
+          "Yes; I will attend the extra lessons tomorrow.",
+          "Yes: I will attend the extra lessons tomorrow."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Yes, I will attend the extra lessons tomorrow."
+      }
+    ]
+  }
+}

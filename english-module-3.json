@@ -1,0 +1,1710 @@
+{
+  "subject": "English Language",
+  "exam": "BECE",
+  "module": "Module 3: Tenses, Aspect, and Voice",
+  "passages": {},
+  "subjects": {
+    "English Language": [
+      {
+        "id": "eng-mod3-001",
+        "topic": "Primary Time Frames",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The earth ________ round the sun once every 365¼ days.",
+        "options": [
+          "revolve",
+          "revolves",
+          "revolved",
+          "revolving"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: revolves"
+      },
+      {
+        "id": "eng-mod3-002",
+        "topic": "Primary Time Frames",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Every morning, our school prefect ________ the bell for morning assembly.",
+        "options": [
+          "ring",
+          "rings",
+          "rang",
+          "rung"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: rings"
+      },
+      {
+        "id": "eng-mod3-003",
+        "topic": "Primary Time Frames",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Last week, the Governor ________ our local government area to commission a new hospital.",
+        "options": [
+          "visits",
+          "visit",
+          "visited",
+          "visiting"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: visited"
+      },
+      {
+        "id": "eng-mod3-004",
+        "topic": "Primary Time Frames",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Our JSS3 class ________ for the excursion to Yankari Game Reserve next Friday.",
+        "options": [
+          "left",
+          "will leave",
+          "leaves yesterday",
+          "has left"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: will leave"
+      },
+      {
+        "id": "eng-mod3-005",
+        "topic": "Primary Time Frames",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Oil ________ on water because it is less dense.",
+        "options": [
+          "float",
+          "floats",
+          "floated",
+          "floating"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: floats"
+      },
+      {
+        "id": "eng-mod3-006",
+        "topic": "Primary Time Frames",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Two years ago, my elder sister ________ from the University of Benin.",
+        "options": [
+          "graduates",
+          "graduated",
+          "will graduate",
+          "graduating"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: graduated"
+      },
+      {
+        "id": "eng-mod3-007",
+        "topic": "Primary Time Frames",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "She usually ________ her homework immediately after returning from school.",
+        "options": [
+          "do",
+          "does",
+          "did",
+          "doing"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: does"
+      },
+      {
+        "id": "eng-mod3-008",
+        "topic": "Primary Time Frames",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which sentence expresses a habitual action?",
+        "options": [
+          "Emeka broke the flower vase yesterday.",
+          "Emeka will travel to Enugu tomorrow.",
+          "Emeka brushes his teeth twice daily.",
+          "Emeka is reading his English textbook."
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: Emeka brushes his teeth twice daily."
+      },
+      {
+        "id": "eng-mod3-009",
+        "topic": "Primary Time Frames",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "In 1960, Nigeria ________ a sovereign and independent nation.",
+        "options": [
+          "becomes",
+          "become",
+          "became",
+          "will become"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: became"
+      },
+      {
+        "id": "eng-mod3-010",
+        "topic": "Primary Time Frames",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "We ________ our BECE English Language paper tomorrow morning.",
+        "options": [
+          "wrote",
+          "write",
+          "shall write",
+          "written"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: shall write"
+      },
+      {
+        "id": "eng-mod3-011",
+        "topic": "Primary Time Frames",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "A magnet ________ iron filings towards itself.",
+        "options": [
+          "attract",
+          "attracts",
+          "attracted",
+          "attracting"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: attracts"
+      },
+      {
+        "id": "eng-mod3-012",
+        "topic": "Primary Time Frames",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "My father ________ a new pair of school shoes for me last Saturday.",
+        "options": [
+          "buy",
+          "buys",
+          "bought",
+          "buying"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: bought"
+      },
+      {
+        "id": "eng-mod3-013",
+        "topic": "Primary Time Frames",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "If it rains heavily tomorrow, the football match ________ postponed.",
+        "options": [
+          "was",
+          "will be",
+          "is",
+          "were"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: will be"
+      },
+      {
+        "id": "eng-mod3-014",
+        "topic": "Primary Time Frames",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which tense is used to state universal or scientific truths?",
+        "options": [
+          "Simple Past Tense",
+          "Simple Present Tense",
+          "Past Continuous Tense",
+          "Future Perfect Tense"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Simple Present Tense"
+      },
+      {
+        "id": "eng-mod3-015",
+        "topic": "Primary Time Frames",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The plane from Abuja ________ at the Lagos airport ten minutes ago.",
+        "options": [
+          "lands",
+          "landed",
+          "will land",
+          "landing"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: landed"
+      },
+      {
+        "id": "eng-mod3-016",
+        "topic": "Primary Time Frames",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Every Sunday, Mr. Okonkwo ________ his family to church in his car.",
+        "options": [
+          "drive",
+          "drives",
+          "drove",
+          "driven"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: drives"
+      },
+      {
+        "id": "eng-mod3-017",
+        "topic": "Primary Time Frames",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "I promise I ________ you as soon as the results are released.",
+        "options": [
+          "called",
+          "will call",
+          "calls",
+          "calling"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: will call"
+      },
+      {
+        "id": "eng-mod3-018",
+        "topic": "Primary Time Frames",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Plants ________ carbon dioxide during photosynthesis.",
+        "options": [
+          "absorb",
+          "absorbs",
+          "absorbed",
+          "absorbing"
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: absorb"
+      },
+      {
+        "id": "eng-mod3-019",
+        "topic": "Primary Time Frames",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Yesterday evening, the power supply ________ suddenly while we were eating.",
+        "options": [
+          "goes off",
+          "went off",
+          "will go off",
+          "going off"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: went off"
+      },
+      {
+        "id": "eng-mod3-020",
+        "topic": "Primary Time Frames",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Next month, our school ________ its 25th anniversary.",
+        "options": [
+          "celebrated",
+          "celebrates",
+          "will celebrate",
+          "celebrating"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: will celebrate"
+      },
+      {
+        "id": "eng-mod3-021",
+        "topic": "Primary Time Frames",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Honesty ________ the best policy.",
+        "options": [
+          "were",
+          "is",
+          "are",
+          "be"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: is"
+      },
+      {
+        "id": "eng-mod3-022",
+        "topic": "Primary Time Frames",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Did you ________ the letter to the post office yesterday?",
+        "options": [
+          "took",
+          "takes",
+          "take",
+          "taken"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: take"
+      },
+      {
+        "id": "eng-mod3-023",
+        "topic": "Primary Time Frames",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The train ________ the station at 6:00 a.m. every weekday.",
+        "options": [
+          "leave",
+          "leaves",
+          "left",
+          "leaving"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: leaves"
+      },
+      {
+        "id": "eng-mod3-024",
+        "topic": "Primary Time Frames",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Last term, Bola ________ first position in her class.",
+        "options": [
+          "takes",
+          "took",
+          "will take",
+          "taken"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: took"
+      },
+      {
+        "id": "eng-mod3-025",
+        "topic": "Primary Time Frames",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "I hope our team ________ the upcoming inter-school tournament.",
+        "options": [
+          "won",
+          "will win",
+          "wins yesterday",
+          "winning"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: will win"
+      },
+      {
+        "id": "eng-mod3-026",
+        "topic": "The 12 Verb Aspects",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the tense aspect of: “The students are writing their mock examination right now.”",
+        "options": [
+          "Simple Present",
+          "Present Continuous",
+          "Present Perfect",
+          "Past Continuous"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Present Continuous"
+      },
+      {
+        "id": "eng-mod3-027",
+        "topic": "The 12 Verb Aspects",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "She ________ in this school since 2021.",
+        "options": [
+          "is teaching",
+          "has been teaching",
+          "taught",
+          "teaches"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: has been teaching"
+      },
+      {
+        "id": "eng-mod3-028",
+        "topic": "The 12 Verb Aspects",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "By the time we arrived at the park, the bus ________.",
+        "options": [
+          "leaves",
+          "has left",
+          "had left",
+          "is leaving"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: had left"
+      },
+      {
+        "id": "eng-mod3-029",
+        "topic": "The 12 Verb Aspects",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "At 8:00 p.m. last night, my mother ________ dinner in the kitchen.",
+        "options": [
+          "cooks",
+          "was cooking",
+          "has cooked",
+          "will cook"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: was cooking"
+      },
+      {
+        "id": "eng-mod3-030",
+        "topic": "The 12 Verb Aspects",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the tense aspect: “By next July, we shall have completed our JSS3 final exams.”",
+        "options": [
+          "Simple Future",
+          "Future Continuous",
+          "Future Perfect",
+          "Present Perfect"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: Future Perfect"
+      },
+      {
+        "id": "eng-mod3-031",
+        "topic": "The 12 Verb Aspects",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "I ________ already ________ my assignment before the teacher entered the class.",
+        "options": [
+          "have / finished",
+          "had / finished",
+          "will / finish",
+          "am / finishing"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: had / finished"
+      },
+      {
+        "id": "eng-mod3-032",
+        "topic": "The 12 Verb Aspects",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Listen! Somebody ________ at the front door.",
+        "options": [
+          "knocks",
+          "knocked",
+          "is knocking",
+          "had knocked"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: is knocking"
+      },
+      {
+        "id": "eng-mod3-033",
+        "topic": "The 12 Verb Aspects",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "They ________ football for two hours when the heavy downpour began.",
+        "options": [
+          "are playing",
+          "had been playing",
+          "play",
+          "will play"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: had been playing"
+      },
+      {
+        "id": "eng-mod3-034",
+        "topic": "The 12 Verb Aspects",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the tense aspect: “Chioma has broken her ruler.”",
+        "options": [
+          "Simple Past",
+          "Past Perfect",
+          "Present Perfect",
+          "Present Continuous"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: Present Perfect"
+      },
+      {
+        "id": "eng-mod3-035",
+        "topic": "The 12 Verb Aspects",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "This time tomorrow, we ________ on our way to Abuja.",
+        "options": [
+          "shall travel",
+          "shall be travelling",
+          "travelled",
+          "have travelled"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: shall be travelling"
+      },
+      {
+        "id": "eng-mod3-036",
+        "topic": "The 12 Verb Aspects",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "While the teacher ________ on the chalkboard, two boys were whispering at the back.",
+        "options": [
+          "writes",
+          "was writing",
+          "has written",
+          "will write"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: was writing"
+      },
+      {
+        "id": "eng-mod3-037",
+        "topic": "The 12 Verb Aspects",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "We ________ the principal yet today.",
+        "options": [
+          "didn't see",
+          "haven't seen",
+          "hadn't seen",
+          "don't see"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: haven't seen"
+      },
+      {
+        "id": "eng-mod3-038",
+        "topic": "The 12 Verb Aspects",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the tense aspect: “By December, Mr. Adewale will have been working here for ten years.”",
+        "options": [
+          "Future Perfect",
+          "Future Continuous",
+          "Future Perfect Continuous",
+          "Present Perfect Continuous"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: Future Perfect Continuous"
+      },
+      {
+        "id": "eng-mod3-039",
+        "topic": "The 12 Verb Aspects",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The farmers ________ their crops before the harmattan season set in.",
+        "options": [
+          "harvest",
+          "had harvested",
+          "are harvesting",
+          "have harvested"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: had harvested"
+      },
+      {
+        "id": "eng-mod3-040",
+        "topic": "The 12 Verb Aspects",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Look at those dark clouds! It ________ soon.",
+        "options": [
+          "rained",
+          "is going to rain",
+          "had rained",
+          "has rained"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: is going to rain"
+      },
+      {
+        "id": "eng-mod3-041",
+        "topic": "The 12 Verb Aspects",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "I ________ my lost wristwatch anywhere; have you seen it?",
+        "options": [
+          "hadn't found",
+          "haven't found",
+          "wasn't finding",
+          "won't find"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: haven't found"
+      },
+      {
+        "id": "eng-mod3-042",
+        "topic": "The 12 Verb Aspects",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the tense aspect: “The choir was rehearsing when the light went out.”",
+        "options": [
+          "Present Continuous",
+          "Past Continuous",
+          "Past Perfect",
+          "Past Perfect Continuous"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Past Continuous"
+      },
+      {
+        "id": "eng-mod3-043",
+        "topic": "The 12 Verb Aspects",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "How long ________ you ________ for the school bus?",
+        "options": [
+          "are / waiting",
+          "have / been waiting",
+          "did / waited",
+          "were / wait"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: have / been waiting"
+      },
+      {
+        "id": "eng-mod3-044",
+        "topic": "The 12 Verb Aspects",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "After she ________ the letter, she posted it immediately.",
+        "options": [
+          "writes",
+          "had written",
+          "is writing",
+          "will write"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: had written"
+      },
+      {
+        "id": "eng-mod3-045",
+        "topic": "The 12 Verb Aspects",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "At 10:00 a.m. tomorrow, the governor ________ the new library.",
+        "options": [
+          "commissioned",
+          "will be commissioning",
+          "has commissioned",
+          "had commissioned"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: will be commissioning"
+      },
+      {
+        "id": "eng-mod3-046",
+        "topic": "The 12 Verb Aspects",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the tense aspect: “Musa plays table tennis every evening.”",
+        "options": [
+          "Simple Present",
+          "Present Continuous",
+          "Present Perfect",
+          "Simple Past"
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: Simple Present"
+      },
+      {
+        "id": "eng-mod3-047",
+        "topic": "The 12 Verb Aspects",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The baby ________ soundly for three hours now.",
+        "options": [
+          "is sleeping",
+          "has been sleeping",
+          "slept",
+          "was sleeping"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: has been sleeping"
+      },
+      {
+        "id": "eng-mod3-048",
+        "topic": "The 12 Verb Aspects",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "When I reached home, I realized that I ________ my keys in the classroom.",
+        "options": [
+          "leave",
+          "have left",
+          "had left",
+          "am leaving"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: had left"
+      },
+      {
+        "id": "eng-mod3-049",
+        "topic": "The 12 Verb Aspects",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which sentence is in the Present Perfect Tense?",
+        "options": [
+          "She wrote a letter yesterday.",
+          "She has written three letters today.",
+          "She was writing a letter when I came.",
+          "She will write a letter tomorrow."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: She has written three letters today."
+      },
+      {
+        "id": "eng-mod3-050",
+        "topic": "The 12 Verb Aspects",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "By the time the firefighters arrived, the fire ________ most of the market stalls.",
+        "options": [
+          "destroys",
+          "has destroyed",
+          "had destroyed",
+          "is destroying"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: had destroyed"
+      },
+      {
+        "id": "eng-mod3-051",
+        "topic": "Active Voice vs. Passive Voice",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to passive voice: “The cat chased the rat.”",
+        "options": [
+          "The rat is chased by the cat.",
+          "The rat was chased by the cat.",
+          "The rat was being chased by the cat.",
+          "The rat has been chased by the cat."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: The rat was chased by the cat."
+      },
+      {
+        "id": "eng-mod3-052",
+        "topic": "Active Voice vs. Passive Voice",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to passive voice: “The teacher punishes stubborn students.”",
+        "options": [
+          "Stubborn students were punished by the teacher.",
+          "Stubborn students are punished by the teacher.",
+          "Stubborn students are being punished by the teacher.",
+          "Stubborn students have been punished by the teacher."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Stubborn students are punished by the teacher."
+      },
+      {
+        "id": "eng-mod3-053",
+        "topic": "Active Voice vs. Passive Voice",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to active voice: “The national anthem was sung by the school choir.”",
+        "options": [
+          "The school choir sings the national anthem.",
+          "The school choir sang the national anthem.",
+          "The school choir is singing the national anthem.",
+          "The school choir had sung the national anthem."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: The school choir sang the national anthem."
+      },
+      {
+        "id": "eng-mod3-054",
+        "topic": "Active Voice vs. Passive Voice",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to passive voice: “Amina is sweeping the classroom.”",
+        "options": [
+          "The classroom is swept by Amina.",
+          "The classroom was being swept by Amina.",
+          "The classroom is being swept by Amina.",
+          "The classroom has been swept by Amina."
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: The classroom is being swept by Amina."
+      },
+      {
+        "id": "eng-mod3-055",
+        "topic": "Active Voice vs. Passive Voice",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to passive voice: “The mechanic has repaired my father's car.”",
+        "options": [
+          "My father's car was repaired by the mechanic.",
+          "My father's car is repaired by the mechanic.",
+          "My father's car has been repaired by the mechanic.",
+          "My father's car had been repaired by the mechanic."
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: My father's car has been repaired by the mechanic."
+      },
+      {
+        "id": "eng-mod3-056",
+        "topic": "Active Voice vs. Passive Voice",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to passive voice: “The principal will address the students tomorrow.”",
+        "options": [
+          "The students would be addressed by the principal tomorrow.",
+          "The students will be addressed by the principal tomorrow.",
+          "The students are addressed by the principal tomorrow.",
+          "The students were addressed by the principal tomorrow."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: The students will be addressed by the principal tomorrow."
+      },
+      {
+        "id": "eng-mod3-057",
+        "topic": "Active Voice vs. Passive Voice",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the voice of the sentence: “The window pane was broken during the storm.”",
+        "options": [
+          "Active Voice",
+          "Passive Voice",
+          "Imperative Voice",
+          "Reflexive Voice"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Passive Voice"
+      },
+      {
+        "id": "eng-mod3-058",
+        "topic": "Active Voice vs. Passive Voice",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to passive voice: “Who wrote the novel Things Fall Apart?”",
+        "options": [
+          "By whom is the novel Things Fall Apart written?",
+          "By whom was the novel Things Fall Apart written?",
+          "Who was the novel Things Fall Apart written?",
+          "By who was the novel Things Fall Apart written?"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: By whom was the novel Things Fall Apart written?"
+      },
+      {
+        "id": "eng-mod3-059",
+        "topic": "Active Voice vs. Passive Voice",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to passive voice: “The boys were playing football when it started raining.”",
+        "options": [
+          "Football was played by the boys when it started raining.",
+          "Football was being played by the boys when it started raining.",
+          "Football is being played by the boys when it started raining.",
+          "Football had been played by the boys when it started raining."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Football was being played by the boys when it started raining."
+      },
+      {
+        "id": "eng-mod3-060",
+        "topic": "Active Voice vs. Passive Voice",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to active voice: “Delicious jollof rice is cooked by my mother every Sunday.”",
+        "options": [
+          "My mother cooked delicious jollof rice every Sunday.",
+          "My mother cooks delicious jollof rice every Sunday.",
+          "My mother is cooking delicious jollof rice every Sunday.",
+          "My mother has cooked delicious jollof rice every Sunday."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: My mother cooks delicious jollof rice every Sunday."
+      },
+      {
+        "id": "eng-mod3-061",
+        "topic": "Active Voice vs. Passive Voice",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to passive voice: “Someone stole my bicycle yesterday.”",
+        "options": [
+          "My bicycle is stolen yesterday.",
+          "My bicycle was stolen yesterday.",
+          "My bicycle has been stolen yesterday.",
+          "My bicycle had been stolen yesterday."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: My bicycle was stolen yesterday."
+      },
+      {
+        "id": "eng-mod3-062",
+        "topic": "Active Voice vs. Passive Voice",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which of the following sentences is in the Active Voice?",
+        "options": [
+          "The letter was posted by Tunde.",
+          "The thief has been arrested by the police.",
+          "The carpenter made a sturdy wooden table.",
+          "The bell is rung every morning."
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: The carpenter made a sturdy wooden table."
+      },
+      {
+        "id": "eng-mod3-063",
+        "topic": "Active Voice vs. Passive Voice",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to passive voice: “The doctor had examined the patient before the ambulance arrived.”",
+        "options": [
+          "The patient was examined by the doctor before the ambulance arrived.",
+          "The patient had been examined by the doctor before the ambulance arrived.",
+          "The patient has been examined by the doctor before the ambulance arrived.",
+          "The patient is examined by the doctor before the ambulance arrived."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: The patient had been examined by the doctor before the ambulance arrived."
+      },
+      {
+        "id": "eng-mod3-064",
+        "topic": "Active Voice vs. Passive Voice",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to passive voice: “Close the gate immediately.”",
+        "options": [
+          "Let the gate closed immediately.",
+          "Let the gate be closed immediately.",
+          "The gate is closed immediately.",
+          "The gate was closed immediately."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Let the gate be closed immediately."
+      },
+      {
+        "id": "eng-mod3-065",
+        "topic": "Active Voice vs. Passive Voice",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Why is the passive voice preferred in: “Two suspects were arrested last night”?",
+        "options": [
+          "The action happened in the future.",
+          "The performer of the action (the police) is obvious/understood.",
+          "There is no object in the sentence.",
+          "The sentence is a question."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: The performer of the action (the police) is obvious/understood."
+      },
+      {
+        "id": "eng-mod3-066",
+        "topic": "Active Voice vs. Passive Voice",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to active voice: “The homework will be submitted by the students on Monday.”",
+        "options": [
+          "The students submitted the homework on Monday.",
+          "The students will submit the homework on Monday.",
+          "The students submit the homework on Monday.",
+          "The students are submitting the homework on Monday."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: The students will submit the homework on Monday."
+      },
+      {
+        "id": "eng-mod3-067",
+        "topic": "Active Voice vs. Passive Voice",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to passive voice: “They are building a new clinic in our village.”",
+        "options": [
+          "A new clinic is built in our village.",
+          "A new clinic was being built in our village.",
+          "A new clinic is being built in our village.",
+          "A new clinic has been built in our village."
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: A new clinic is being built in our village."
+      },
+      {
+        "id": "eng-mod3-068",
+        "topic": "Active Voice vs. Passive Voice",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to passive voice: “Did you wash the plates?”",
+        "options": [
+          "Were the plates washed by you?",
+          "Are the plates washed by you?",
+          "Was the plates washed by you?",
+          "Have the plates been washed by you?"
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: Were the plates washed by you?"
+      },
+      {
+        "id": "eng-mod3-069",
+        "topic": "Active Voice vs. Passive Voice",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the voice: “The prize was won by a JSS3 student.”",
+        "options": [
+          "Active Voice",
+          "Passive Voice",
+          "Direct Voice",
+          "Indirect Voice"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Passive Voice"
+      },
+      {
+        "id": "eng-mod3-070",
+        "topic": "Active Voice vs. Passive Voice",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to active voice: “The lost wallet has been found by a kind passer-by.”",
+        "options": [
+          "A kind passer-by found the lost wallet.",
+          "A kind passer-by has found the lost wallet.",
+          "A kind passer-by had found the lost wallet.",
+          "A kind passer-by finds the lost wallet."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: A kind passer-by has found the lost wallet."
+      },
+      {
+        "id": "eng-mod3-071",
+        "topic": "Active Voice vs. Passive Voice",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to passive voice: “The heavy wind uprooted several trees.”",
+        "options": [
+          "Several trees are uprooted by the heavy wind.",
+          "Several trees were uprooted by the heavy wind.",
+          "Several trees have been uprooted by the heavy wind.",
+          "Several trees were being uprooted by the heavy wind."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Several trees were uprooted by the heavy wind."
+      },
+      {
+        "id": "eng-mod3-072",
+        "topic": "Active Voice vs. Passive Voice",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to passive voice: “We must obey the school rules.”",
+        "options": [
+          "The school rules must obeyed by us.",
+          "The school rules must be obeyed by us.",
+          "The school rules must have been obeyed by us.",
+          "The school rules are obeyed by us."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: The school rules must be obeyed by us."
+      },
+      {
+        "id": "eng-mod3-073",
+        "topic": "Active Voice vs. Passive Voice",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which sentence is in the Passive Voice?",
+        "options": [
+          "Ngozi watered the flowers this morning.",
+          "The flowers were watered by Ngozi this morning.",
+          "Ngozi is watering the flowers now.",
+          "Ngozi will water the flowers later."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: The flowers were watered by Ngozi this morning."
+      },
+      {
+        "id": "eng-mod3-074",
+        "topic": "Active Voice vs. Passive Voice",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to active voice: “English is spoken all over the world.”",
+        "options": [
+          "People spoke English all over the world.",
+          "People speak English all over the world.",
+          "People are speaking English all over the world.",
+          "People have spoken English all over the world."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: People speak English all over the world."
+      },
+      {
+        "id": "eng-mod3-075",
+        "topic": "Active Voice vs. Passive Voice",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Change to passive voice: “The referee blew the final whistle.”",
+        "options": [
+          "The final whistle is blown by the referee.",
+          "The final whistle was blown by the referee.",
+          "The final whistle has been blown by the referee.",
+          "The final whistle was being blown by the referee."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: The final whistle was blown by the referee."
+      },
+      {
+        "id": "eng-mod3-076",
+        "topic": "Tense Consistency & Shift Errors",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the sentence with correct tense consistency:",
+        "options": [
+          "She walked into the room and sits on the chair.",
+          "She walked into the room and sat on the chair.",
+          "She walks into the room and sat on the chair.",
+          "She was walking into the room and sits on the chair."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: She walked into the room and sat on the chair."
+      },
+      {
+        "id": "eng-mod3-077",
+        "topic": "Tense Consistency & Shift Errors",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the correct verb to maintain tense consistency: “When the bell rang, the students packed their bags and ________ home.”",
+        "options": [
+          "go",
+          "goes",
+          "went",
+          "going"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: went"
+      },
+      {
+        "id": "eng-mod3-078",
+        "topic": "Tense Consistency & Shift Errors",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which sentence contains an inappropriate tense shift?",
+        "options": [
+          "He opened the door, looked around, and entered the house.",
+          "Yesterday, I went to the market and buy some fresh tomatoes.",
+          "Every morning, she wakes up early and prepares breakfast.",
+          "If you study hard, you will pass your exams."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Yesterday, I went to the market and buy some fresh tomatoes."
+      },
+      {
+        "id": "eng-mod3-079",
+        "topic": "Tense Consistency & Shift Errors",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Correct the tense error: “Bola picked up the pen and begins to write.”",
+        "options": [
+          "Bola picks up the pen and began to write.",
+          "Bola picked up the pen and began to write.",
+          "Bola picked up the pen and will begin to write.",
+          "Bola picking up the pen and began to write."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Bola picked up the pen and began to write."
+      },
+      {
+        "id": "eng-mod3-080",
+        "topic": "Tense Consistency & Shift Errors",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "“The teacher explained the topic clearly so that every student ________ understand it.”",
+        "options": [
+          "can",
+          "could",
+          "will",
+          "may"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: could"
+      },
+      {
+        "id": "eng-mod3-081",
+        "topic": "Tense Consistency & Shift Errors",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the option that avoids a tense shift: “Whenever my uncle visits us, he ________ gifts for everyone.”",
+        "options": [
+          "brought",
+          "brings",
+          "had brought",
+          "was bringing"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: brings"
+      },
+      {
+        "id": "eng-mod3-082",
+        "topic": "Tense Consistency & Shift Errors",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the sentence with NO tense shift error:",
+        "options": [
+          "The dog barked loudly and chases the stranger away.",
+          "The dog barked loudly and chased the stranger away.",
+          "The dog barks loudly and chased the stranger away.",
+          "The dog is barking loudly and chased the stranger away."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: The dog barked loudly and chased the stranger away."
+      },
+      {
+        "id": "eng-mod3-083",
+        "topic": "Tense Consistency & Shift Errors",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "“She told me that she ________ to Lagos the following day.”",
+        "options": [
+          "will travel",
+          "would travel",
+          "travels",
+          "has travelled"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: would travel"
+      },
+      {
+        "id": "eng-mod3-084",
+        "topic": "Tense Consistency & Shift Errors",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which sentence maintains proper tense sequence?",
+        "options": [
+          "He said that he is feeling sick yesterday.",
+          "He said that he was feeling sick yesterday.",
+          "He says that he was feeling sick tomorrow.",
+          "He said that he will be feeling sick yesterday."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: He said that he was feeling sick yesterday."
+      },
+      {
+        "id": "eng-mod3-085",
+        "topic": "Tense Consistency & Shift Errors",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "“As soon as the rain stopped, the children ran outside and ________ playing.”",
+        "options": [
+          "start",
+          "starts",
+          "started",
+          "starting"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: started"
+      },
+      {
+        "id": "eng-mod3-086",
+        "topic": "Tense Consistency & Shift Errors",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the sentence with an acceptable tense shift (stating a permanent truth after a past verb):",
+        "options": [
+          "Our science teacher taught us that water boiled at 100°C.",
+          "Our science teacher taught us that water boils at 100°C.",
+          "Our science teacher teaches us that water boiled at 100°C.",
+          "Our science teacher taught us that water will boil at 100°C."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Our science teacher taught us that water boils at 100°C."
+      },
+      {
+        "id": "eng-mod3-087",
+        "topic": "Tense Consistency & Shift Errors",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the correct verb: “Before the doctor arrived, the nurse ________ the patient's temperature.”",
+        "options": [
+          "checks",
+          "has checked",
+          "had checked",
+          "is checking"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: had checked"
+      },
+      {
+        "id": "eng-mod3-088",
+        "topic": "Tense Consistency & Shift Errors",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Fix the tense shift: “We were watching television when the lights suddenly go out.”",
+        "options": [
+          "We are watching television when the lights suddenly went out.",
+          "We were watching television when the lights suddenly went out.",
+          "We watched television when the lights suddenly go out.",
+          "We were watching television when the lights suddenly going out."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: We were watching television when the lights suddenly went out."
+      },
+      {
+        "id": "eng-mod3-089",
+        "topic": "Tense Consistency & Shift Errors",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "“If she had invited me to the party, I ________ attended.”",
+        "options": [
+          "will have",
+          "would have",
+          "shall have",
+          "have"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: would have"
+      },
+      {
+        "id": "eng-mod3-090",
+        "topic": "Tense Consistency & Shift Errors",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which sentence is grammatically consistent in tense?",
+        "options": [
+          "Chinedu finished his meal, washed his hands, and goes to bed.",
+          "Chinedu finished his meal, washed his hands, and went to bed.",
+          "Chinedu finishes his meal, washed his hands, and went to bed.",
+          "Chinedu finished his meal, washes his hands, and went to bed."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Chinedu finished his meal, washed his hands, and went to bed."
+      },
+      {
+        "id": "eng-mod3-091",
+        "topic": "Tense Consistency & Shift Errors",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "“My mother asked me where I ________ the previous evening.”",
+        "options": [
+          "go",
+          "have gone",
+          "had gone",
+          "am going"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: had gone"
+      },
+      {
+        "id": "eng-mod3-092",
+        "topic": "Tense Consistency & Shift Errors",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the sentence with a tense consistency error:",
+        "options": [
+          "She smiled brightly when she saw her examination result.",
+          "The athlete tripped, fell down, and hurts his knee.",
+          "We always pray before we eat our meals.",
+          "By the time you wake up, I will have left for work."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: The athlete tripped, fell down, and hurts his knee."
+      },
+      {
+        "id": "eng-mod3-093",
+        "topic": "Tense Consistency & Shift Errors",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "“Unless he apologizes, I ________ speak to him again.”",
+        "options": [
+          "wouldn't",
+          "won't",
+          "didn't",
+          "hadn't"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: won't"
+      },
+      {
+        "id": "eng-mod3-094",
+        "topic": "Tense Consistency & Shift Errors",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the correct sequence of tenses: “I knew that he ________ the truth.”",
+        "options": [
+          "is telling",
+          "was telling",
+          "tells",
+          "will tell"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: was telling"
+      },
+      {
+        "id": "eng-mod3-095",
+        "topic": "Tense Consistency & Shift Errors",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Fix the error: “During the holidays, we visited the museum and see many ancient artifacts.”",
+        "options": [
+          "During the holidays, we visit the museum and saw many ancient artifacts.",
+          "During the holidays, we visited the museum and saw many ancient artifacts.",
+          "During the holidays, we visited the museum and will see many ancient artifacts.",
+          "During the holidays, we are visiting the museum and saw many ancient artifacts."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: During the holidays, we visited the museum and saw many ancient artifacts."
+      },
+      {
+        "id": "eng-mod3-096",
+        "topic": "Tense Consistency & Shift Errors",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "“While Musa was reading his novel, Fatima ________ her uniform.”",
+        "options": [
+          "irons",
+          "is ironing",
+          "was ironing",
+          "has ironed"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: was ironing"
+      },
+      {
+        "id": "eng-mod3-097",
+        "topic": "Tense Consistency & Shift Errors",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which sentence has consistent future time reference?",
+        "options": [
+          "When I get home, I took a cold bath.",
+          "When I get home, I will take a cold bath.",
+          "When I got home, I will take a cold bath.",
+          "When I get home, I had taken a cold bath."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: When I get home, I will take a cold bath."
+      },
+      {
+        "id": "eng-mod3-098",
+        "topic": "Tense Consistency & Shift Errors",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "“The principal warned the students that anyone caught cheating ________ expelled.”",
+        "options": [
+          "will be",
+          "would be",
+          "is",
+          "has been"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: would be"
+      },
+      {
+        "id": "eng-mod3-099",
+        "topic": "Tense Consistency & Shift Errors",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the sentence with correct tense usage:",
+        "options": [
+          "Yesterday, the choir sings beautifully and wins first prize.",
+          "Yesterday, the choir sang beautifully and won first prize.",
+          "Yesterday, the choir sang beautifully and wins first prize.",
+          "Yesterday, the choir is singing beautifully and won first prize."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Yesterday, the choir sang beautifully and won first prize."
+      },
+      {
+        "id": "eng-mod3-100",
+        "topic": "Tense Consistency & Shift Errors",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "“She has lived in Warri since she ________ a little girl.”",
+        "options": [
+          "is",
+          "was",
+          "has been",
+          "will be"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: was"
+      }
+    ]
+  }
+}

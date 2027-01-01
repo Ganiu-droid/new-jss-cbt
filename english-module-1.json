@@ -1,0 +1,1710 @@
+{
+  "subject": "English Language",
+  "exam": "BECE",
+  "module": "Module 1: Parts of Speech & Basic Grammar",
+  "passages": {},
+  "subjects": {
+    "English Language": [
+      {
+        "id": "eng-mod1-001",
+        "topic": "Nouns & Possessives",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the abstract noun in the sentence: “Her wisdom saved the entire village from crisis.”",
+        "options": [
+          "village",
+          "entire",
+          "wisdom",
+          "saved"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: wisdom"
+      },
+      {
+        "id": "eng-mod1-002",
+        "topic": "Nouns & Possessives",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which of the following is a proper noun?",
+        "options": [
+          "river",
+          "River Niger",
+          "country",
+          "student"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: River Niger"
+      },
+      {
+        "id": "eng-mod1-003",
+        "topic": "Nouns & Possessives",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "A ________ of cattle was seen grazing near the school compound.",
+        "options": [
+          "fleet",
+          "herd",
+          "swarm",
+          "bouquet"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: herd"
+      },
+      {
+        "id": "eng-mod1-004",
+        "topic": "Nouns & Possessives",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which of these nouns is concrete?",
+        "options": [
+          "honesty",
+          "bravery",
+          "chalkboard",
+          "childhood"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: chalkboard"
+      },
+      {
+        "id": "eng-mod1-005",
+        "topic": "Nouns & Possessives",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "What is the correct plural form of the noun “chief”?",
+        "options": [
+          "chieves",
+          "chiefs",
+          "chiefes",
+          "chieven"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: chiefs"
+      },
+      {
+        "id": "eng-mod1-006",
+        "topic": "Nouns & Possessives",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the correct plural form of “ox”.",
+        "options": [
+          "oxes",
+          "oxs",
+          "oxen",
+          "oxens"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: oxen"
+      },
+      {
+        "id": "eng-mod1-007",
+        "topic": "Nouns & Possessives",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the collective noun in this sentence: “The panel of judges reached a unanimous decision.”",
+        "options": [
+          "judges",
+          "decision",
+          "panel",
+          "unanimous"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: panel"
+      },
+      {
+        "id": "eng-mod1-008",
+        "topic": "Nouns & Possessives",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which sentence uses the possessive apostrophe correctly for a singular noun?",
+        "options": [
+          "The boy's bag is on the desk.",
+          "The boys' bag is on the desk.",
+          "The boys bag's is on the desk.",
+          "The boy bag is on the desk."
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: The boy's bag is on the desk."
+      },
+      {
+        "id": "eng-mod1-009",
+        "topic": "Nouns & Possessives",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the correct possessive form for multiple girls owning uniforms:",
+        "options": [
+          "The girl's uniforms are neat.",
+          "The girls' uniforms are neat.",
+          "The girls uniforms' are neat.",
+          "The girls's uniforms are neat."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: The girls' uniforms are neat."
+      },
+      {
+        "id": "eng-mod1-010",
+        "topic": "Nouns & Possessives",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "What is the plural form of “passer-by”?",
+        "options": [
+          "passer-bys",
+          "passers-by",
+          "passers-bys",
+          "passer-bies"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: passers-by"
+      },
+      {
+        "id": "eng-mod1-011",
+        "topic": "Nouns & Possessives",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which of the following is an uncountable noun?",
+        "options": [
+          "chair",
+          "advice",
+          "bottle",
+          "pencil"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: advice"
+      },
+      {
+        "id": "eng-mod1-012",
+        "topic": "Nouns & Possessives",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the common noun in the sentence: “Amina travelled to Abuja during the holiday.”",
+        "options": [
+          "Amina",
+          "Abuja",
+          "holiday",
+          "travelled"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: holiday"
+      },
+      {
+        "id": "eng-mod1-013",
+        "topic": "Nouns & Possessives",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the correct plural form of “phenomenon”.",
+        "options": [
+          "phenomenons",
+          "phenomena",
+          "phenomenas",
+          "phenomenon"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: phenomena"
+      },
+      {
+        "id": "eng-mod1-014",
+        "topic": "Nouns & Possessives",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The ________ toys were scattered all over the sitting room.",
+        "options": [
+          "childrens'",
+          "children's",
+          "childrens",
+          "child's'"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: children's"
+      },
+      {
+        "id": "eng-mod1-015",
+        "topic": "Nouns & Possessives",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "A ________ of ships anchored at the Lagos port yesterday.",
+        "options": [
+          "flock",
+          "troop",
+          "fleet",
+          "gang"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: fleet"
+      },
+      {
+        "id": "eng-mod1-016",
+        "topic": "Nouns & Possessives",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which noun changes its internal vowel to form its plural?",
+        "options": [
+          "table",
+          "goose",
+          "box",
+          "tomato"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: goose"
+      },
+      {
+        "id": "eng-mod1-017",
+        "topic": "Nouns & Possessives",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which of these is NOT an abstract noun?",
+        "options": [
+          "justice",
+          "sorrow",
+          "perfume",
+          "freedom"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: perfume"
+      },
+      {
+        "id": "eng-mod1-018",
+        "topic": "Nouns & Possessives",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the correctly punctuated sentence:",
+        "options": [
+          "Mr. James's car is parked outside.",
+          "Mr. Jame's car is parked outside.",
+          "Mr. James car's is parked outside.",
+          "Mr. Jamess' car is parked outside."
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: Mr. James's car is parked outside."
+      },
+      {
+        "id": "eng-mod1-019",
+        "topic": "Nouns & Possessives",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "What is the plural form of “louse”?",
+        "options": [
+          "louses",
+          "lice",
+          "lousies",
+          "lices"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: lice"
+      },
+      {
+        "id": "eng-mod1-020",
+        "topic": "Nouns & Possessives",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "In the sentence “The congregation listened attentively to the pastor,” the underlined word congregation is a ________ noun.",
+        "options": [
+          "proper",
+          "abstract",
+          "collective",
+          "material"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: collective"
+      },
+      {
+        "id": "eng-mod1-021",
+        "topic": "Pronouns & Agreement",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Chinedu and ________ were selected to represent the school in the debate.",
+        "options": [
+          "me",
+          "I",
+          "myself",
+          "mine"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: I"
+      },
+      {
+        "id": "eng-mod1-022",
+        "topic": "Pronouns & Agreement",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The principal congratulated Ngozi and ________ on our brilliant performance.",
+        "options": [
+          "I",
+          "we",
+          "me",
+          "myself"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: me"
+      },
+      {
+        "id": "eng-mod1-023",
+        "topic": "Pronouns & Agreement",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the reflexive pronoun in the sentence: “She accidentally cut herself while peeling the yam.”",
+        "options": [
+          "She",
+          "herself",
+          "while",
+          "the"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: herself"
+      },
+      {
+        "id": "eng-mod1-024",
+        "topic": "Pronouns & Agreement",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The man ________ wallet was stolen reported the matter to the police.",
+        "options": [
+          "who",
+          "whom",
+          "whose",
+          "which"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: whose"
+      },
+      {
+        "id": "eng-mod1-025",
+        "topic": "Pronouns & Agreement",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "________ of the two prefects has submitted the attendance register?",
+        "options": [
+          "Who",
+          "Which",
+          "Whom",
+          "Whose"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Which"
+      },
+      {
+        "id": "eng-mod1-026",
+        "topic": "Pronouns & Agreement",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the correct pronoun to complete the sentence: “Each of the students must bring ________ own mathematical set.”",
+        "options": [
+          "their",
+          "his or her",
+          "our",
+          "them"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: his or her"
+      },
+      {
+        "id": "eng-mod1-027",
+        "topic": "Pronouns & Agreement",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Neither the captain nor the players brought ________ jerseys to the pitch.",
+        "options": [
+          "his",
+          "their",
+          "her",
+          "its"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: their"
+      },
+      {
+        "id": "eng-mod1-028",
+        "topic": "Pronouns & Agreement",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "That blue textbook on the table is ________.",
+        "options": [
+          "my",
+          "mine",
+          "me",
+          "I"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: mine"
+      },
+      {
+        "id": "eng-mod1-029",
+        "topic": "Pronouns & Agreement",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "________ are the books I borrowed from the library last week.",
+        "options": [
+          "This",
+          "That",
+          "These",
+          "It"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: These"
+      },
+      {
+        "id": "eng-mod1-030",
+        "topic": "Pronouns & Agreement",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the indefinite pronoun in the sentence: “Somebody left the classroom door open.”",
+        "options": [
+          "classroom",
+          "Somebody",
+          "door",
+          "open"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Somebody"
+      },
+      {
+        "id": "eng-mod1-031",
+        "topic": "Pronouns & Agreement",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Everyone in the girls' hostel has washed ________ bedsheets.",
+        "options": [
+          "their",
+          "her",
+          "his",
+          "our"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: her"
+      },
+      {
+        "id": "eng-mod1-032",
+        "topic": "Pronouns & Agreement",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The governor ________ commissioned the new science laboratory. (Emphatic pronoun)",
+        "options": [
+          "him",
+          "himself",
+          "his",
+          "he"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: himself"
+      },
+      {
+        "id": "eng-mod1-033",
+        "topic": "Pronouns & Agreement",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "This is the exact spot ________ the accident occurred.",
+        "options": [
+          "which",
+          "where",
+          "who",
+          "whom"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: where"
+      },
+      {
+        "id": "eng-mod1-034",
+        "topic": "Pronouns & Agreement",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Between you and ________, the mathematics test was quite challenging.",
+        "options": [
+          "I",
+          "me",
+          "myself",
+          "we"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: me"
+      },
+      {
+        "id": "eng-mod1-035",
+        "topic": "Pronouns & Agreement",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The dog wagged ________ tail happily when it saw its owner.",
+        "options": [
+          "it's",
+          "its",
+          "its'",
+          "it"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: its"
+      },
+      {
+        "id": "eng-mod1-036",
+        "topic": "Pronouns & Agreement",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "________ knocked at the gate a few minutes ago?",
+        "options": [
+          "Whom",
+          "Who",
+          "Whose",
+          "Which"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Who"
+      },
+      {
+        "id": "eng-mod1-037",
+        "topic": "Pronouns & Agreement",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "All the students blamed ________ for failing to read the instructions.",
+        "options": [
+          "themselves",
+          "themself",
+          "theirselves",
+          "himself"
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: themselves"
+      },
+      {
+        "id": "eng-mod1-038",
+        "topic": "Pronouns & Agreement",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Either Fatima or her sisters will lend you ________ notes.",
+        "options": [
+          "her",
+          "their",
+          "his",
+          "its"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: their"
+      },
+      {
+        "id": "eng-mod1-039",
+        "topic": "Pronouns & Agreement",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The bicycle ________ my father bought for me has a flat tyre.",
+        "options": [
+          "who",
+          "whom",
+          "which",
+          "whose"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: which"
+      },
+      {
+        "id": "eng-mod1-040",
+        "topic": "Pronouns & Agreement",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "________ is expected to obey the school rules and regulations.",
+        "options": [
+          "Everybody",
+          "Many",
+          "Both",
+          "Few"
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: Everybody"
+      },
+      {
+        "id": "eng-mod1-041",
+        "topic": "Verbs & Basic Tenses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the action verb in the sentence: “The athlete sprinted across the finish line.”",
+        "options": [
+          "athlete",
+          "across",
+          "sprinted",
+          "finish"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: sprinted"
+      },
+      {
+        "id": "eng-mod1-042",
+        "topic": "Verbs & Basic Tenses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "In the sentence “The soup tastes delicious,” the verb tastes functions as a/an ________ verb.",
+        "options": [
+          "action",
+          "linking",
+          "auxiliary",
+          "modal"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: linking"
+      },
+      {
+        "id": "eng-mod1-043",
+        "topic": "Verbs & Basic Tenses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which word is the auxiliary verb in: “The students are writing their mock examination.”",
+        "options": [
+          "students",
+          "are",
+          "writing",
+          "examination"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: are"
+      },
+      {
+        "id": "eng-mod1-044",
+        "topic": "Verbs & Basic Tenses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "She ________ to church every Sunday morning.",
+        "options": [
+          "go",
+          "goes",
+          "going",
+          "gone"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: goes"
+      },
+      {
+        "id": "eng-mod1-045",
+        "topic": "Verbs & Basic Tenses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Yesterday, my mother ________ a delicious pot of egusi soup.",
+        "options": [
+          "cook",
+          "cooks",
+          "cooked",
+          "cooking"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: cooked"
+      },
+      {
+        "id": "eng-mod1-046",
+        "topic": "Verbs & Basic Tenses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "By this time tomorrow, we ________ our final paper.",
+        "options": [
+          "write",
+          "wrote",
+          "shall write",
+          "writing"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: shall write"
+      },
+      {
+        "id": "eng-mod1-047",
+        "topic": "Verbs & Basic Tenses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the linking verb: “After the long journey, the travellers looked exhausted.”",
+        "options": [
+          "journey",
+          "travellers",
+          "looked",
+          "exhausted"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: looked"
+      },
+      {
+        "id": "eng-mod1-048",
+        "topic": "Verbs & Basic Tenses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The sun ________ in the east and sets in the west.",
+        "options": [
+          "rise",
+          "rises",
+          "rose",
+          "rising"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: rises"
+      },
+      {
+        "id": "eng-mod1-049",
+        "topic": "Verbs & Basic Tenses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Last night, the thief ________ through the back window.",
+        "options": [
+          "escape",
+          "escapes",
+          "escaped",
+          "escaping"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: escaped"
+      },
+      {
+        "id": "eng-mod1-050",
+        "topic": "Verbs & Basic Tenses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which sentence is in the Simple Future Tense?",
+        "options": [
+          "Adeola plays netball every evening.",
+          "Adeola played netball yesterday.",
+          "Adeola will play netball tomorrow.",
+          "Adeola is playing netball now."
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: Adeola will play netball tomorrow."
+      },
+      {
+        "id": "eng-mod1-051",
+        "topic": "Verbs & Basic Tenses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "What is the simple past tense of the verb “broadcast”?",
+        "options": [
+          "broadcasted",
+          "broadcast",
+          "broadcasts",
+          "broadcasting"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: broadcast"
+      },
+      {
+        "id": "eng-mod1-052",
+        "topic": "Verbs & Basic Tenses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "In the sentence “Emeka has completed his assignment,” the word has is a/an ________ verb.",
+        "options": [
+          "main",
+          "linking",
+          "auxiliary",
+          "transitive"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: auxiliary"
+      },
+      {
+        "id": "eng-mod1-053",
+        "topic": "Verbs & Basic Tenses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Water ________ at 100 degrees Celsius.",
+        "options": [
+          "boil",
+          "boils",
+          "boiled",
+          "boiling"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: boils"
+      },
+      {
+        "id": "eng-mod1-054",
+        "topic": "Verbs & Basic Tenses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Two weeks ago, the school ________ its annual inter-house sports competition.",
+        "options": [
+          "hold",
+          "holds",
+          "held",
+          "holding"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: held"
+      },
+      {
+        "id": "eng-mod1-055",
+        "topic": "Verbs & Basic Tenses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which of the following verbs is commonly used as a linking verb?",
+        "options": [
+          "jump",
+          "kick",
+          "seem",
+          "throw"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: seem"
+      },
+      {
+        "id": "eng-mod1-056",
+        "topic": "Verbs & Basic Tenses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "I ________ my uncle in Port Harcourt next holiday.",
+        "options": [
+          "visited",
+          "visit",
+          "will visit",
+          "visits"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: will visit"
+      },
+      {
+        "id": "eng-mod1-057",
+        "topic": "Verbs & Basic Tenses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The past tense of “seek” is ________.",
+        "options": [
+          "seeked",
+          "sought",
+          "saught",
+          "seeking"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: sought"
+      },
+      {
+        "id": "eng-mod1-058",
+        "topic": "Verbs & Basic Tenses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the main verb in: “They should respect their elders at all times.”",
+        "options": [
+          "They",
+          "should",
+          "respect",
+          "elders"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: respect"
+      },
+      {
+        "id": "eng-mod1-059",
+        "topic": "Verbs & Basic Tenses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Every morning, the rooster ________ loudly at dawn.",
+        "options": [
+          "crow",
+          "crows",
+          "crowed",
+          "crowing"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: crows"
+      },
+      {
+        "id": "eng-mod1-060",
+        "topic": "Verbs & Basic Tenses",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the correct verb form: “She ________ her wrist during yesterday's basketball match.”",
+        "options": [
+          "sprain",
+          "sprains",
+          "sprained",
+          "spraining"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: sprained"
+      },
+      {
+        "id": "eng-mod1-061",
+        "topic": "Adjectives & Adverbs (Modifiers)",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the adjective in the sentence: “The intelligent girl won the scholarship.”",
+        "options": [
+          "girl",
+          "won",
+          "intelligent",
+          "scholarship"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: intelligent"
+      },
+      {
+        "id": "eng-mod1-062",
+        "topic": "Adjectives & Adverbs (Modifiers)",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Of the two brothers, Tunde is the ________.",
+        "options": [
+          "tall",
+          "taller",
+          "tallest",
+          "most tall"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: taller"
+      },
+      {
+        "id": "eng-mod1-063",
+        "topic": "Adjectives & Adverbs (Modifiers)",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Mount Everest is the ________ mountain in the world.",
+        "options": [
+          "high",
+          "higher",
+          "highest",
+          "most high"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: highest"
+      },
+      {
+        "id": "eng-mod1-064",
+        "topic": "Adjectives & Adverbs (Modifiers)",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the correct comparative form of “bad”.",
+        "options": [
+          "badder",
+          "worse",
+          "worst",
+          "more bad"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: worse"
+      },
+      {
+        "id": "eng-mod1-065",
+        "topic": "Adjectives & Adverbs (Modifiers)",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the adverb of manner: “The choir sang melodiously during the assembly.”",
+        "options": [
+          "choir",
+          "sang",
+          "melodiously",
+          "assembly"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: melodiously"
+      },
+      {
+        "id": "eng-mod1-066",
+        "topic": "Adjectives & Adverbs (Modifiers)",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the correct word to complete the sentence: “Please drive ________ because the road is slippery.”",
+        "options": [
+          "careful",
+          "carefully",
+          "care",
+          "carefulness"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: carefully"
+      },
+      {
+        "id": "eng-mod1-067",
+        "topic": "Adjectives & Adverbs (Modifiers)",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The word “yesterday” in “We arrived yesterday” is an adverb of ________.",
+        "options": [
+          "place",
+          "manner",
+          "time",
+          "degree"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: time"
+      },
+      {
+        "id": "eng-mod1-068",
+        "topic": "Adjectives & Adverbs (Modifiers)",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which word in this sentence is an adverb of degree? “The examination was extremely difficult.”",
+        "options": [
+          "examination",
+          "was",
+          "extremely",
+          "difficult"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: extremely"
+      },
+      {
+        "id": "eng-mod1-069",
+        "topic": "Adjectives & Adverbs (Modifiers)",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "This question is ________ than the previous one.",
+        "options": [
+          "easy",
+          "easier",
+          "easiest",
+          "more easy"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: easier"
+      },
+      {
+        "id": "eng-mod1-070",
+        "topic": "Adjectives & Adverbs (Modifiers)",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the adverb of place: “Look everywhere for the missing key.”",
+        "options": [
+          "Look",
+          "everywhere",
+          "missing",
+          "key"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: everywhere"
+      },
+      {
+        "id": "eng-mod1-071",
+        "topic": "Adjectives & Adverbs (Modifiers)",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "She speaks English very ________.",
+        "options": [
+          "fluent",
+          "fluently",
+          "fluency",
+          "more fluent"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: fluently"
+      },
+      {
+        "id": "eng-mod1-072",
+        "topic": "Adjectives & Adverbs (Modifiers)",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "What is the superlative form of “generous”?",
+        "options": [
+          "generousest",
+          "more generous",
+          "most generous",
+          "generouser"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: most generous"
+      },
+      {
+        "id": "eng-mod1-073",
+        "topic": "Adjectives & Adverbs (Modifiers)",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which sentence uses an adjective correctly after a linking verb?",
+        "options": [
+          "The flowers smell sweetly.",
+          "The flowers smell sweet.",
+          "The flowers smell sweetness.",
+          "The flowers sweetly smell."
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: The flowers smell sweet."
+      },
+      {
+        "id": "eng-mod1-074",
+        "topic": "Adjectives & Adverbs (Modifiers)",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Hauwa ran ________ than all the other girls in the 100-metre race.",
+        "options": [
+          "fast",
+          "faster",
+          "fastest",
+          "more fast"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: faster"
+      },
+      {
+        "id": "eng-mod1-075",
+        "topic": "Adjectives & Adverbs (Modifiers)",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the demonstrative adjective in: “Those mangoes look very ripe.”",
+        "options": [
+          "Those",
+          "mangoes",
+          "very",
+          "ripe"
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: Those"
+      },
+      {
+        "id": "eng-mod1-076",
+        "topic": "Adjectives & Adverbs (Modifiers)",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The injured player walked ________ off the field.",
+        "options": [
+          "slow",
+          "slowly",
+          "slower",
+          "slowness"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: slowly"
+      },
+      {
+        "id": "eng-mod1-077",
+        "topic": "Adjectives & Adverbs (Modifiers)",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "This is the ________ movie I have ever watched.",
+        "options": [
+          "interesting",
+          "more interesting",
+          "most interesting",
+          "interestinger"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: most interesting"
+      },
+      {
+        "id": "eng-mod1-078",
+        "topic": "Adjectives & Adverbs (Modifiers)",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "In the sentence “He seldom visits the library,” the word seldom is an adverb of ________.",
+        "options": [
+          "place",
+          "manner",
+          "frequency/time",
+          "degree"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: frequency/time"
+      },
+      {
+        "id": "eng-mod1-079",
+        "topic": "Adjectives & Adverbs (Modifiers)",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the correct option: “The patient is feeling much ________ today.”",
+        "options": [
+          "good",
+          "well",
+          "better",
+          "best"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: better"
+      },
+      {
+        "id": "eng-mod1-080",
+        "topic": "Adjectives & Adverbs (Modifiers)",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which word is NOT an adverb?",
+        "options": [
+          "quickly",
+          "friendly",
+          "silently",
+          "neatly"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: friendly"
+      },
+      {
+        "id": "eng-mod1-081",
+        "topic": "Prepositions, Conjunctions & Interjections",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The school assembly starts ________ 7:45 a.m. prompt.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "by"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: at"
+      },
+      {
+        "id": "eng-mod1-082",
+        "topic": "Prepositions, Conjunctions & Interjections",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Nigeria gained her independence ________ October 1, 1960.",
+        "options": [
+          "in",
+          "at",
+          "on",
+          "since"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: on"
+      },
+      {
+        "id": "eng-mod1-083",
+        "topic": "Prepositions, Conjunctions & Interjections",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The frightened cat jumped ________ the fence to escape the dog.",
+        "options": [
+          "under",
+          "over",
+          "between",
+          "among"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: over"
+      },
+      {
+        "id": "eng-mod1-084",
+        "topic": "Prepositions, Conjunctions & Interjections",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Share these oranges equally ________ the two brothers.",
+        "options": [
+          "among",
+          "between",
+          "into",
+          "beside"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: between"
+      },
+      {
+        "id": "eng-mod1-085",
+        "topic": "Prepositions, Conjunctions & Interjections",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Share the sweets equally ________ all the students in the class.",
+        "options": [
+          "between",
+          "among",
+          "through",
+          "across"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: among"
+      },
+      {
+        "id": "eng-mod1-086",
+        "topic": "Prepositions, Conjunctions & Interjections",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the preposition of direction: “The boys walked towards the stadium.”",
+        "options": [
+          "boys",
+          "walked",
+          "towards",
+          "stadium"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: towards"
+      },
+      {
+        "id": "eng-mod1-087",
+        "topic": "Prepositions, Conjunctions & Interjections",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which of the following is a coordinating conjunction (FANBOYS)?",
+        "options": [
+          "although",
+          "because",
+          "yet",
+          "unless"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: yet"
+      },
+      {
+        "id": "eng-mod1-088",
+        "topic": "Prepositions, Conjunctions & Interjections",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "He studied very hard, ________ he passed the examination with flying colours.",
+        "options": [
+          "but",
+          "so",
+          "or",
+          "yet"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: so"
+      },
+      {
+        "id": "eng-mod1-089",
+        "topic": "Prepositions, Conjunctions & Interjections",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the subordinating conjunction in: “We stayed indoors because it was raining heavily.”",
+        "options": [
+          "stayed",
+          "indoors",
+          "because",
+          "heavily"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: because"
+      },
+      {
+        "id": "eng-mod1-090",
+        "topic": "Prepositions, Conjunctions & Interjections",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "You will not succeed ________ you work hard.",
+        "options": [
+          "if",
+          "unless",
+          "since",
+          "and"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: unless"
+      },
+      {
+        "id": "eng-mod1-091",
+        "topic": "Prepositions, Conjunctions & Interjections",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "________ she was tired, she stayed awake to finish her homework.",
+        "options": [
+          "Because",
+          "Although",
+          "Therefore",
+          "So"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Although"
+      },
+      {
+        "id": "eng-mod1-092",
+        "topic": "Prepositions, Conjunctions & Interjections",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Which punctuation mark normally follows a strong interjection?",
+        "options": [
+          "Full stop (.)",
+          "Question mark (?)",
+          "Exclamation mark (!)",
+          "Semicolon (;)"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: Exclamation mark (!)"
+      },
+      {
+        "id": "eng-mod1-093",
+        "topic": "Prepositions, Conjunctions & Interjections",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Identify the interjection in the sentence: “Hurray! Our school won the state quiz competition.”",
+        "options": [
+          "Hurray",
+          "school",
+          "won",
+          "competition"
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: Hurray"
+      },
+      {
+        "id": "eng-mod1-094",
+        "topic": "Prepositions, Conjunctions & Interjections",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Choose the appropriate interjection to express pain:",
+        "options": [
+          "Bravo!",
+          "Ouch!",
+          "Alas!",
+          "Phew!"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Ouch!"
+      },
+      {
+        "id": "eng-mod1-095",
+        "topic": "Prepositions, Conjunctions & Interjections",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "________! The baby is sleeping peacefully.",
+        "options": [
+          "Hurrah",
+          "Hush",
+          "Alas",
+          "Oops"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Hush"
+      },
+      {
+        "id": "eng-mod1-096",
+        "topic": "Prepositions, Conjunctions & Interjections",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "My birthday is ________ July.",
+        "options": [
+          "on",
+          "at",
+          "in",
+          "for"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: in"
+      },
+      {
+        "id": "eng-mod1-097",
+        "topic": "Prepositions, Conjunctions & Interjections",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The swimmer dived ________ the deep end of the pool.",
+        "options": [
+          "in",
+          "into",
+          "on",
+          "at"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: into"
+      },
+      {
+        "id": "eng-mod1-098",
+        "topic": "Prepositions, Conjunctions & Interjections",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Neither Bola ________ her sister attended the party.",
+        "options": [
+          "or",
+          "nor",
+          "and",
+          "but"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: nor"
+      },
+      {
+        "id": "eng-mod1-099",
+        "topic": "Prepositions, Conjunctions & Interjections",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Wait here ________ I return from the principal's office.",
+        "options": [
+          "unless",
+          "until",
+          "because",
+          "although"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: until"
+      },
+      {
+        "id": "eng-mod1-100",
+        "topic": "Prepositions, Conjunctions & Interjections",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "________! I forgot to bring my literature textbook to class.",
+        "options": [
+          "Bravo",
+          "Oops",
+          "Hurray",
+          "Hush"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Oops"
+      }
+    ]
+  }
+}
