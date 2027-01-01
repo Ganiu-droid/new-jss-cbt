@@ -15,7 +15,7 @@
     {
       "id": "english",
       "name": "English Language",
-      "file": "english.json",
+      "file": "english-module-4",
       "classes": ["JSS 1", "JSS 2", "JSS 3", "BECE"]
     },
     {
