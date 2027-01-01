@@ -5,11 +5,8 @@
   "exam": "BECE",
   "version": "1.0.0",
   "files": [
-    "english.json",
-    "english-module-4.json",
-    "mathematics.json",
-    "basic-science.json",
-    "basic-technology.json"
+    "english-module-4.json"
+
   ],
   "subjects": [
     {
