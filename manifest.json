@@ -14,24 +14,6 @@
       "name": "English Language",
       "file": "english-module-4",
       "classes": ["JSS 1", "JSS 2", "JSS 3", "BECE"]
-    },
-    {
-      "id": "mathematics",
-      "name": "Mathematics",
-      "file": "mathematics.json",
-      "classes": ["JSS 1", "JSS 2", "JSS 3", "BECE"]
-    },
-    {
-      "id": "basic-science",
-      "name": "Basic Science",
-      "file": "basic-science.json",
-      "classes": ["JSS 1", "JSS 2", "JSS 3", "BECE"]
-    },
-    {
-      "id": "basic-technology",
-      "name": "Basic Technology",
-      "file": "basic-technology.json",
-      "classes": ["JSS 2", "JSS 3", "BECE"]
     }
   ]
 }
