@@ -1,19 +1,7 @@
 {
-  "portal": "THE SCIENCE SQUARE TUTORIALS",
-  "motto": "Fostering learning, fueling ambitions.",
-  "phone": "08137450840",
-  "exam": "BECE",
-  "version": "1.0.0",
-  "files": [
-    "english-module-4.json"
-
-  ],
-  "subjects": [
-    {
-      "id": "english",
-      "name": "English Language",
-      "file": "english-module-4",
-      "classes": ["JSS 1", "JSS 2", "JSS 3", "BECE"]
-    }
-  ]
+"title": "BECE Junior Star CBT Question Bank",
+"version": "1.0.0",
+"files": [
+"english-module-4.json"
+]
 }

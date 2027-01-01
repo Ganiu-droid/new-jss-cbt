@@ -386,7 +386,7 @@
     }
 
     /* ==========================================================================
-       3. SETUP DASHBOARD (SEARCH + CLASS/EXAM DROPDOWN + MANIFEST SUBJECTS)
+       3. SETUP DASHBOARD (SEARCH, CLASS/EXAM DROPDOWN & MANIFEST SUBJECTS)
        ========================================================================== */
     .setup-wrapper {
       background: var(--bg-card);
@@ -465,6 +465,17 @@
 
     @media (max-width: 820px) {
       .controls-top-grid { grid-template-columns: 1fr; }
+    }
+
+    .custom-controls-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    @media (max-width: 640px) {
+      .custom-controls-row { grid-template-columns: 1fr; }
     }
 
     .form-label {
@@ -1311,14 +1322,27 @@
 
           <div id="subject-picker-list" class="subject-picker-list"></div>
 
-          <div style="max-width:340px; margin-bottom:18px;">
-            <label for="questions-per-subject-select" class="form-label">Questions per Subject</label>
-            <select id="questions-per-subject-select" class="form-select">
-              <option value="5">5 Questions per subject</option>
-              <option value="10">10 Questions per subject</option>
-              <option value="15">15 Questions per subject</option>
-              <option value="all" selected>All Available Questions</option>
-            </select>
+          <div class="custom-controls-row">
+            <div>
+              <label for="questions-per-subject-select" class="form-label">Questions per Subject</label>
+              <select id="questions-per-subject-select" class="form-select">
+                <option value="5">5 Questions per subject</option>
+                <option value="10">10 Questions per subject</option>
+                <option value="15">15 Questions per subject</option>
+                <option value="all" selected>All Available Questions</option>
+              </select>
+            </div>
+            <div>
+              <label for="time-per-question-select" class="form-label">Time per Question</label>
+              <select id="time-per-question-select" class="form-select">
+                <option value="30">30 seconds / question</option>
+                <option value="60">1 minute / question</option>
+                <option value="90">1 min 30 secs / question</option>
+                <option value="120" selected>2 minutes / question (Default)</option>
+                <option value="180">3 minutes / question</option>
+                <option value="300">5 minutes / question</option>
+              </select>
+            </div>
           </div>
 
           <div class="summary-preview-box">
@@ -1575,31 +1599,73 @@
       }
 
       async function loadFromManifest() {
+        const badge = document.getElementById("bank-stats-text");
         try {
           const resp = await fetch("./manifest.json", { cache: "no-store" });
           if (resp.ok) {
             const manifest = await resp.json();
-            if (Array.isArray(manifest.files) && manifest.files.length > 0) {
+            const fileList = Array.isArray(manifest) ? manifest : (Array.isArray(manifest.files) ? manifest.files : []);
+            if (fileList.length > 0) {
               const merged = { subjects: {} };
-              for (const file of manifest.files) {
-                try {
-                  const r = await fetch("./" + file, { cache: "no-store" });
-                  if (r.ok) {
+              let loadedCount = 0;
+
+              const appendQuestions = (subjName, items) => {
+                if (!Array.isArray(items) || items.length === 0) return;
+                if (!merged.subjects[subjName]) merged.subjects[subjName] = [];
+                merged.subjects[subjName].push(...items);
+              };
+
+              await Promise.all(
+                fileList.map(async (file) => {
+                  const cleanPath = String(file).replace(/^\/+/, "");
+                  try {
+                    const r = await fetch(`./${cleanPath}`, { cache: "no-store" });
+                    if (!r.ok) {
+                      console.warn(`Skipping missing file: ${cleanPath} (HTTP ${r.status})`);
+                      return;
+                    }
                     const data = await r.json();
-                    const subjName = data.subject || file.replace(/\.json$/i, "").replace(/-/g, " ");
-                    if (Array.isArray(data.questions)) merged.subjects[subjName] = data.questions;
+                    let added = false;
+
+                    // Format 1: { "subjects": { "English Language": [ ... ] } }
+                    if (data && data.subjects && typeof data.subjects === "object") {
+                      Object.entries(data.subjects).forEach(([subjName, list]) => {
+                        appendQuestions(subjName, list);
+                        if (Array.isArray(list) && list.length > 0) added = true;
+                      });
+                    }
+                    // Format 2: { "subject": "English Language", "questions": [ ... ] }
+                    else if (data && Array.isArray(data.questions)) {
+                      const subjName = data.subject || cleanPath.replace(/\.json$/i, "").replace(/[-_]+/g, " ");
+                      appendQuestions(subjName, data.questions);
+                      added = data.questions.length > 0;
+                    }
+
+                    if (added) loadedCount++;
+                  } catch (err) {
+                    console.warn(`Could not load ${cleanPath}:`, err);
                   }
-                } catch {}
-              }
+                })
+              );
+
               if (Object.keys(merged.subjects).length > 0) {
                 bankData = merged;
-                document.getElementById("bank-stats-text").textContent = "manifest.json Loaded \u2705";
+                const totalQs = Object.values(merged.subjects).reduce((sum, arr) => sum + arr.length, 0);
+                badge.textContent = `${loadedCount}/${fileList.length} Files • ${totalQs} Qs Loaded`;
+                badge.className = "source-badge live";
+              } else {
+                badge.textContent = "Demo Bank Ready";
+                badge.className = "source-badge fallback";
               }
             }
+          } else {
+            badge.textContent = "Demo Bank Ready";
+            badge.className = "source-badge fallback";
           }
-        } catch {
-          document.getElementById("bank-stats-text").textContent = "Demo Bank Ready";
-          document.getElementById("bank-stats-text").className = "source-badge fallback";
+        } catch (err) {
+          console.warn("Manifest load error, using demo bank:", err);
+          badge.textContent = "Demo Bank Ready";
+          badge.className = "source-badge fallback";
         }
         populateSubjectDropdown();
         renderSubjects();
@@ -1721,13 +1787,28 @@
         return selection;
       }
 
+      function getSecondsPerQuestion() {
+        const el = document.getElementById("time-per-question-select");
+        const val = el ? parseInt(el.value, 10) : 120;
+        return Number.isFinite(val) && val > 0 ? val : 120;
+      }
+
+      function formatDuration(secs) {
+        const safe = Math.max(0, Math.ceil(secs));
+        const m = String(Math.floor(safe / 60)).padStart(2, "0");
+        const s = String(safe % 60).padStart(2, "0");
+        return `${m}:${s}`;
+      }
+
       function updatePreview() {
         const selection = getFilteredQuestionsForSelection();
         const subjects = Object.keys(selection);
         const total = subjects.reduce((sum, s) => sum + selection[s].length, 0);
+        const secsPerQ = getSecondsPerQuestion();
+        const totalSecs = total > 0 ? total * secsPerQ : 0;
         document.getElementById("preview-subject-count").textContent = subjects.length;
         document.getElementById("preview-question-count").textContent = total;
-        document.getElementById("preview-time-allotted").textContent = Math.max(5, Math.ceil((total * 45) / 60)) + ":00";
+        document.getElementById("preview-time-allotted").textContent = formatDuration(totalSecs);
         if (total > 0) document.getElementById("custom-error").style.display = "none";
       }
 
@@ -1755,11 +1836,10 @@
         const display = document.getElementById("timer-display");
         const box = document.getElementById("timer-box");
         box.classList.remove("warning");
+        display.textContent = formatDuration(state.remainingSeconds);
         state.timerInterval = setInterval(() => {
           state.remainingSeconds--;
-          const m = String(Math.floor(Math.max(0, state.remainingSeconds) / 60)).padStart(2, "0");
-          const s = String(Math.max(0, state.remainingSeconds) % 60).padStart(2, "0");
-          display.textContent = m + ":" + s;
+          display.textContent = formatDuration(state.remainingSeconds);
           if (state.remainingSeconds <= 60) box.classList.add("warning");
           if (state.remainingSeconds <= 0) submitQuiz();
         }, 1000);
@@ -1840,6 +1920,7 @@
       document.getElementById("class-exam-select").addEventListener("change", renderSubjects);
       document.getElementById("topic-search-input").addEventListener("input", renderSubjects);
       document.getElementById("questions-per-subject-select").addEventListener("change", updatePreview);
+      document.getElementById("time-per-question-select").addEventListener("change", updatePreview);
       document.getElementById("mode-custom-btn").addEventListener("click", () => {
         state.mode = "custom";
         document.getElementById("mode-custom-btn").className = "mode-card active-custom";
@@ -1893,7 +1974,8 @@
         });
         state.currentSubject = subjects[0];
         const totalQs = subjects.reduce((sum, s) => sum + sessionQuestions[s].length, 0);
-        state.totalDurationSeconds = state.mode === "quick" ? 1200 : Math.max(300, Math.ceil(totalQs * 45));
+        const secsPerQ = getSecondsPerQuestion();
+        state.totalDurationSeconds = state.mode === "quick" ? 1200 : totalQs * secsPerQ;
         state.remainingSeconds = state.totalDurationSeconds;
         document.getElementById("display-candidate-name").textContent = name;
         document.getElementById("display-subject-combo").textContent = subjects.join(" • ");
