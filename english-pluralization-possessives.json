@@ -1,0 +1,860 @@
+{
+  "subject": "English Language",
+  "exam": "BECE",
+  "module": "Pluralization and Possessive Rules",
+  "passages": {},
+  "subjects": {
+    "English Language": [
+      {
+        "id": "eng-pp-001",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The three ________ met at the village square to settle the dispute.",
+        "options": [
+          "chief",
+          "chieves",
+          "chiefs",
+          "chief's"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: chiefs"
+      },
+      {
+        "id": "eng-pp-002",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "All the ________ in the maternity ward were fast asleep.",
+        "options": [
+          "babys",
+          "babies",
+          "baby's",
+          "babies'"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: babies"
+      },
+      {
+        "id": "eng-pp-003",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The farmer bought two new ________ to help plough his large farm.",
+        "options": [
+          "oxes",
+          "ox",
+          "oxen",
+          "oxens"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: oxen"
+      },
+      {
+        "id": "eng-pp-004",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Please put all the dirty ________ into the kitchen sink.",
+        "options": [
+          "dishs",
+          "dishes",
+          "dish's",
+          "dishez"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: dishes"
+      },
+      {
+        "id": "eng-pp-005",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The hunter saw a pack of ________ running through the forest.",
+        "options": [
+          "wolfs",
+          "wolfes",
+          "wolves",
+          "wolf's"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: wolves"
+      },
+      {
+        "id": "eng-pp-006",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "My grandmother lost two of her front ________ last year.",
+        "options": [
+          "tooths",
+          "teeths",
+          "teeth",
+          "tooth"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: teeth"
+      },
+      {
+        "id": "eng-pp-007",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Several ________ were grazing peacefully on the green field.",
+        "options": [
+          "sheeps",
+          "sheep",
+          "sheepes",
+          "sheep's"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: sheep"
+      },
+      {
+        "id": "eng-pp-008",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The police arrested the gang of ________ who robbed the bank.",
+        "options": [
+          "thiefs",
+          "thieves",
+          "thieve",
+          "thief's"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: thieves"
+      },
+      {
+        "id": "eng-pp-009",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "We need to buy more ________ for the school library.",
+        "options": [
+          "shelf",
+          "shelfs",
+          "shelves",
+          "shelve"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: shelves"
+      },
+      {
+        "id": "eng-pp-010",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Many ________ attended the annual women's conference in Abuja.",
+        "options": [
+          "woman",
+          "womans",
+          "women",
+          "womens"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: women"
+      },
+      {
+        "id": "eng-pp-011",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The biology teacher asked us to examine the ________ under the microscope.",
+        "options": [
+          "bacteria",
+          "bacteriums",
+          "bacterias",
+          "bacterum"
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: bacteria"
+      },
+      {
+        "id": "eng-pp-012",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "All the ________ of the state governors were invited to the banquet.",
+        "options": [
+          "brother-in-laws",
+          "brothers-in-law",
+          "brothers-in-laws",
+          "brother-in-law's"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: brothers-in-law"
+      },
+      {
+        "id": "eng-pp-013",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The ________ of the two armies met to sign a peace treaty.",
+        "options": [
+          "commander-in-chiefs",
+          "commanders-in-chief",
+          "commanders-in-chiefs",
+          "commander-in-chief's"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: commanders-in-chief"
+      },
+      {
+        "id": "eng-pp-014",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Please give me two ________ of bread from the bakery.",
+        "options": [
+          "loafs",
+          "loaves",
+          "loafes",
+          "loaf"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: loaves"
+      },
+      {
+        "id": "eng-pp-015",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The ________ caught in the trap were very large.",
+        "options": [
+          "mouses",
+          "mice",
+          "mices",
+          "mouse"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: mice"
+      },
+      {
+        "id": "eng-pp-016",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "All the ________ in the compound were chased away by the dog.",
+        "options": [
+          "goose",
+          "gooses",
+          "geese",
+          "geeses"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: geese"
+      },
+      {
+        "id": "eng-pp-017",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The ________ on the dining table are made of pure silver.",
+        "options": [
+          "knifes",
+          "knives",
+          "knive",
+          "knife's"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: knives"
+      },
+      {
+        "id": "eng-pp-018",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "There are many ________ in that old, abandoned building.",
+        "options": [
+          "louse",
+          "louses",
+          "lice",
+          "lices"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: lice"
+      },
+      {
+        "id": "eng-pp-019",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The ________ of the trees turned yellow during the harmattan season.",
+        "options": [
+          "leafs",
+          "leaves",
+          "leafes",
+          "leave"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: leaves"
+      },
+      {
+        "id": "eng-pp-020",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The principal addressed all the ________ during the morning assembly.",
+        "options": [
+          "passer-bys",
+          "passers-by",
+          "passers-bys",
+          "passer-by's"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: passers-by"
+      },
+      {
+        "id": "eng-pp-021",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "My father bought three ________ of yam from the market.",
+        "options": [
+          "tuber",
+          "tubers",
+          "tuberes",
+          "tuber's"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: tubers"
+      },
+      {
+        "id": "eng-pp-022",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The ________ of the judges was final and could not be appealed.",
+        "options": [
+          "crisis",
+          "crises",
+          "crisises",
+          "crisis's"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: crises"
+      },
+      {
+        "id": "eng-pp-023",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Scientists are studying several natural ________ occurring in the atmosphere.",
+        "options": [
+          "phenomenon",
+          "phenomenons",
+          "phenomena",
+          "phenomenas"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: phenomena"
+      },
+      {
+        "id": "eng-pp-024",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "We saw a herd of ________ drinking water at the riverside.",
+        "options": [
+          "deers",
+          "deer",
+          "deeres",
+          "deer's"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: deer"
+      },
+      {
+        "id": "eng-pp-025",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The music teacher tuned all the ________ before the concert began.",
+        "options": [
+          "pianoes",
+          "pianos",
+          "piano's",
+          "pianoz"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: pianos"
+      },
+      {
+        "id": "eng-pp-026",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "That is ________ new school bag on the table.",
+        "options": [
+          "James",
+          "James's",
+          "Jame's",
+          "Jameses"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: James's"
+      },
+      {
+        "id": "eng-pp-027",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The ________ toilets are being renovated by the school management.",
+        "options": [
+          "boy's",
+          "boys'",
+          "boys",
+          "boys's"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: boys'"
+      },
+      {
+        "id": "eng-pp-028",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "We are celebrating ________ Day next week.",
+        "options": [
+          "Childrens'",
+          "Children's",
+          "Childrens",
+          "Child's"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Children's"
+      },
+      {
+        "id": "eng-pp-029",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Have you seen ________ textbook? She has been looking for it.",
+        "options": [
+          "Ngozi",
+          "Ngozis'",
+          "Ngozi's",
+          "Ngozis"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: Ngozi's"
+      },
+      {
+        "id": "eng-pp-030",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The ________ uniforms were neatly ironed for the parade.",
+        "options": [
+          "soldiers'",
+          "soldier's",
+          "soldiers",
+          "soldiers's"
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: soldiers'"
+      },
+      {
+        "id": "eng-pp-031",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "That luxury car belongs to my ________ husband.",
+        "options": [
+          "sister-in-laws'",
+          "sister-in-law's",
+          "sister's-in-law",
+          "sisters-in-law"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: sister-in-law's"
+      },
+      {
+        "id": "eng-pp-032",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "________ and ________ bakery is the most popular in town. (They own it together)",
+        "options": [
+          "Ade's / Bola's",
+          "Ade / Bola's",
+          "Ade's / Bola",
+          "Ades / Bolas"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Ade / Bola's — joint ownership"
+      },
+      {
+        "id": "eng-pp-033",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "________ and ________ shoes were left outside the door. (Each owns separate shoes)",
+        "options": [
+          "Tunde / Chidi's",
+          "Tunde's / Chidi's",
+          "Tundes' / Chidis'",
+          "Tunde's / Chidi"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: Tunde's / Chidi's — separate ownership"
+      },
+      {
+        "id": "eng-pp-034",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The dog wagged ________ tail happily when it saw its owner.",
+        "options": [
+          "it's",
+          "its",
+          "its'",
+          "it"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: its"
+      },
+      {
+        "id": "eng-pp-035",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Whose book is this? It is ________.",
+        "options": [
+          "her's",
+          "hers'",
+          "hers",
+          "her"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: hers"
+      },
+      {
+        "id": "eng-pp-036",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The ________ hostel is located behind the science laboratory.",
+        "options": [
+          "girls'",
+          "girl's",
+          "girls",
+          "girls's"
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: girls'"
+      },
+      {
+        "id": "eng-pp-037",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "We spent our holiday at my ________ house in the village.",
+        "options": [
+          "grandparent's",
+          "grandparents'",
+          "grandparents",
+          "grandparents's"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: grandparents'"
+      },
+      {
+        "id": "eng-pp-038",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The ________ wing of the hospital is fully equipped.",
+        "options": [
+          "womens'",
+          "women's",
+          "woman's",
+          "womens"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: women's"
+      },
+      {
+        "id": "eng-pp-039",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Is that red bicycle ________ or your brother's?",
+        "options": [
+          "your's",
+          "yours'",
+          "yours",
+          "you're"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: yours"
+      },
+      {
+        "id": "eng-pp-040",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The ________ decision to postpone the exam was welcomed by the students.",
+        "options": [
+          "board of governors'",
+          "board's of governors",
+          "board of governor's",
+          "boards of governors"
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: board of governors'"
+      },
+      {
+        "id": "eng-pp-041",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The tailor took my ________ measurements before sewing the dress.",
+        "options": [
+          "mothers'",
+          "mother's",
+          "mothers",
+          "mother"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: mother's"
+      },
+      {
+        "id": "eng-pp-042",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "All the ________ coats were hung on the rack.",
+        "options": [
+          "doctors'",
+          "doctor's",
+          "doctors",
+          "doctors's"
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: doctors'"
+      },
+      {
+        "id": "eng-pp-043",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The ________ feathers are very colourful.",
+        "options": [
+          "peacocks's",
+          "peacock's",
+          "peacocks",
+          "peacock"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: peacock's"
+      },
+      {
+        "id": "eng-pp-044",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Those books on the shelf are ________; please do not touch them.",
+        "options": [
+          "theirs'",
+          "their's",
+          "theirs",
+          "there's"
+        ],
+        "answer": 2,
+        "explanation": "The correct answer is C: theirs"
+      },
+      {
+        "id": "eng-pp-045",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "He gave me ________ worth of airtime for running the errand.",
+        "options": [
+          "five hundred naira",
+          "five hundred naira's",
+          "five hundred nairas'",
+          "five hundreds naira"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: five hundred naira's"
+      },
+      {
+        "id": "eng-pp-046",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "We had a ________ break after the second period.",
+        "options": [
+          "ten minutes",
+          "ten-minute",
+          "ten minute's",
+          "ten-minutes'"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: ten-minute — or \"ten minutes'\" if written without a hyphen"
+      },
+      {
+        "id": "eng-pp-047",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The ________ speeches were broadcast live on national television.",
+        "options": [
+          "presidents'",
+          "president's",
+          "presidents",
+          "president"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: president's"
+      },
+      {
+        "id": "eng-pp-048",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "Every ________ right must be protected by the constitution.",
+        "options": [
+          "citizens'",
+          "citizen's",
+          "citizens",
+          "citizen"
+        ],
+        "answer": 1,
+        "explanation": "The correct answer is B: citizen's"
+      },
+      {
+        "id": "eng-pp-049",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "The ________ feathers were scattered all over the poultry farm.",
+        "options": [
+          "chickens'",
+          "chicken's",
+          "chickens",
+          "chickens's"
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: chickens'"
+      },
+      {
+        "id": "eng-pp-050",
+        "topic": "Pluralization & Possessive Rules",
+        "classes": [
+          "JSS 3",
+          "BECE"
+        ],
+        "question": "I met ________ father at the Parent-Teacher Association meeting.",
+        "options": [
+          "Musa and Zainab's",
+          "Musa's and Zainab's",
+          "Musa's and Zainab",
+          "Musas and Zainabs"
+        ],
+        "answer": 0,
+        "explanation": "The correct answer is A: Musa and Zainab's — assuming they are siblings sharing the same father"
+      }
+    ]
+  }
+}
